@@ -1,0 +1,80 @@
+[
+  {
+    "date": "1957-10-04",
+    "country": "USSR/Russia",
+    "agency": "Roscosmos",
+    "event": "Sputnik 1",
+    "description": "First artificial satellite launched into Earth orbit."
+  },
+  {
+    "date": "1961-04-12",
+    "country": "USSR/Russia",
+    "agency": "Roscosmos",
+    "event": "Yuri Gagarin",
+    "description": "First human spaceflight aboard Vostok 1."
+  },
+  {
+    "date": "1961-05-05",
+    "country": "USA",
+    "agency": "NASA",
+    "event": "Freedom 7",
+    "description": "Alan Shepard becomes the first American in space."
+  },
+  {
+    "date": "1969-07-20",
+    "country": "USA",
+    "agency": "NASA",
+    "event": "Apollo 11",
+    "description": "First human landing on the Moon."
+  },
+  {
+    "date": "1975-07-17",
+    "country": "USA",
+    "agency": "NASA",
+    "event": "Apollo-Soyuz",
+    "description": "Symbolic US-Soviet docking mission during detente."
+  },
+  {
+    "date": "1975-07-17",
+    "country": "USSR/Russia",
+    "agency": "Roscosmos",
+    "event": "Soyuz 19",
+    "description": "Soviet component of the Apollo-Soyuz Test Project."
+  },
+  {
+    "date": "1980-07-18",
+    "country": "India",
+    "agency": "ISRO",
+    "event": "SLV-3",
+    "description": "India places the Rohini satellite into orbit."
+  },
+  {
+    "date": "2008-10-22",
+    "country": "India",
+    "agency": "ISRO",
+    "event": "Chandrayaan-1",
+    "description": "India's first lunar mission launches successfully."
+  },
+  {
+    "date": "2013-11-05",
+    "country": "India",
+    "agency": "ISRO",
+    "event": "Mars Orbiter Mission",
+    "description": "India begins its first interplanetary mission."
+  },
+  {
+    "date": "2014-09-24",
+    "country": "India",
+    "agency": "ISRO",
+    "event": "Mars Orbit Insertion",
+    "description": "India becomes the first nation to reach Mars orbit on its first attempt."
+  },
+  {
+    "date": "2023-08-23",
+    "country": "India",
+    "agency": "ISRO",
+    "event": "Chandrayaan-3",
+    "description": "Successful soft landing near the lunar south pole."
+  }
+]
+

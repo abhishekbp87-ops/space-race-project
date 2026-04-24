@@ -1,0 +1,11 @@
+pandas>=2.0
+numpy
+matplotlib
+seaborn
+plotly>=5.0
+dash>=2.0
+scipy
+pytest
+pyarrow
+jupyter
+

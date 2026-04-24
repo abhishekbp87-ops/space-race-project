@@ -1,0 +1,961 @@
+Company,Location,Date,Time,Rocket,Mission,RocketStatus,Price,MissionStatus,country,year,month,decade,is_space_race
+RVSN USSR,"Kapustin Yar, Russia",1957-02-03,18:05,Soyuz-U,Sputnik 24,Retired,248.8,Partial Failure,USSR/Russia,1957,2,1950s,True
+RVSN USSR,"Kapustin Yar, Russia",1957-09-23,15:25,N1,Salyut 1,Retired,51.8,Success,USSR/Russia,1957,9,1950s,True
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1957-12-12,16:30,Voskhod,Salyut 9,Retired,183.5,Success,USSR/Russia,1957,12,1950s,True
+RVSN USSR,"Kapustin Yar, Russia",1957-12-15,12:00,Voskhod,Kosmos-1971,Retired,186.9,Failure,USSR/Russia,1957,12,1950s,True
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1958-03-07,00:40,Voskhod,Molniya-1960,Retired,39.9,Partial Failure,USSR/Russia,1958,3,1950s,True
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1958-07-28,09:05,Proton-K,Soyuz 15,Retired,62.5,Success,USSR/Russia,1958,7,1950s,True
+NASA,"Kennedy Space Center, Florida, USA",1958-08-13,04:05,Space Shuttle,Gemini 2,Retired,85.5,Success,USA,1958,8,1950s,True
+RVSN USSR,"Kapustin Yar, Russia",1958-09-19,12:25,Vostok-K,Luna 12,Retired,135.0,Success,USSR/Russia,1958,9,1950s,True
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1959-01-24,12:35,R-7 Semyorka,Luna 37,Retired,193.5,Failure,USSR/Russia,1959,1,1950s,True
+NASA,"Vandenberg, California, USA",1959-02-10,21:05,Titan II GLV,STS-06,Retired,30.9,Success,USA,1959,2,1950s,True
+RVSN USSR,"Kapustin Yar, Russia",1959-04-16,21:55,Molniya-M,Soyuz 19,Retired,126.6,Success,USSR/Russia,1959,4,1950s,True
+NASA,"Wallops Flight Facility, Virginia, USA",1959-08-01,14:10,Minotaur I,STS-01,Retired,67.1,Success,USA,1959,8,1950s,True
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1959-08-17,15:50,Proton-K,Sputnik 6,Retired,,Failure,USSR/Russia,1959,8,1950s,True
+RVSN USSR,"Kapustin Yar, Russia",1959-09-05,20:40,Zenit-2,Vostok 10,Retired,86.1,Partial Failure,USSR/Russia,1959,9,1950s,True
+NASA,"Wallops Flight Facility, Virginia, USA",1960-01-13,02:10,Delta IV Heavy,Explorer Mission 32,Retired,44.1,Success,USA,1960,1,1960s,True
+NASA,"Kennedy Space Center, Florida, USA",1960-01-23,11:45,Saturn I,Apollo 13,Retired,70.8,Success,USA,1960,1,1960s,True
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1960-02-04,11:10,Tsyklon-2,Sputnik 18,Retired,19.6,Failure,USSR/Russia,1960,2,1960s,True
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1960-05-11,17:40,Proton-K,Voskhod 25,Retired,88.5,Failure,USSR/Russia,1960,5,1960s,True
+NASA,"Cape Canaveral, Florida, USA",1960-06-17,02:55,Saturn I,STS-11,Retired,155.2,Partial Failure,USA,1960,6,1960s,True
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1961-01-24,09:45,R-7 Semyorka,Sputnik 17,Retired,38.1,Success,USSR/Russia,1961,1,1960s,True
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1961-02-19,14:35,R-7 Semyorka,Voskhod 26,Retired,21.3,Success,USSR/Russia,1961,2,1960s,True
+RVSN USSR,"Kapustin Yar, Russia",1961-03-01,12:50,Soyuz-U,Sputnik 7,Retired,86.5,Success,USSR/Russia,1961,3,1960s,True
+RVSN USSR,"Kapustin Yar, Russia",1961-06-10,18:00,Energia,Kosmos-1991,Retired,49.5,Success,USSR/Russia,1961,6,1960s,True
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1961-08-06,07:35,Soyuz-2.1a,Luna 3,Retired,,Success,USSR/Russia,1961,8,1960s,True
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1961-08-27,01:50,N1,Sputnik 34,Retired,123.6,Success,USSR/Russia,1961,8,1960s,True
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1961-09-03,01:50,Tsyklon-2,Sputnik 49,Retired,34.9,Failure,USSR/Russia,1961,9,1960s,True
+NASA,"Kennedy Space Center, Florida, USA",1962-01-10,07:20,Titan II GLV,Pioneer Mission 12,Retired,123.3,Partial Failure,USA,1962,1,1960s,True
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1962-02-06,08:50,Vostok-K,Vostok 26,Retired,103.1,Success,USSR/Russia,1962,2,1960s,True
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1962-02-22,09:25,Soyuz-2.1a,Sputnik 39,Retired,37.9,Success,USSR/Russia,1962,2,1960s,True
+NASA,"Wallops Flight Facility, Virginia, USA",1962-02-22,10:00,Delta II,Mercury 9,Retired,48.3,Success,USA,1962,2,1960s,True
+RVSN USSR,"Kapustin Yar, Russia",1962-09-13,12:55,Strela,Kosmos-2001,Retired,,Success,USSR/Russia,1962,9,1960s,True
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1962-11-10,14:25,Voskhod,Luna 23,Retired,203.6,Success,USSR/Russia,1962,11,1960s,True
+RVSN USSR,"Kapustin Yar, Russia",1963-02-22,07:00,Energia,Molniya-1990,Retired,94.7,Failure,USSR/Russia,1963,2,1960s,True
+RVSN USSR,"Kapustin Yar, Russia",1963-04-05,23:20,Proton-K,Kosmos-1983,Retired,69.5,Success,USSR/Russia,1963,4,1960s,True
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1963-05-10,15:40,Zenit-2,Salyut 15,Retired,,Success,USSR/Russia,1963,5,1960s,True
+NASA,"Cape Canaveral, Florida, USA",1963-06-09,10:35,Delta II,Mercury 22,Retired,,Success,USA,1963,6,1960s,True
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1963-07-27,23:55,Tsyklon-2,Luna 8,Retired,112.5,Failure,USSR/Russia,1963,7,1960s,True
+NASA,"Kennedy Space Center, Florida, USA",1963-08-06,10:30,Atlas V,Explorer Mission 10,Retired,45.3,Success,USA,1963,8,1960s,True
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1963-09-14,21:20,N1,Vostok 13,Retired,28.1,Failure,USSR/Russia,1963,9,1960s,True
+NASA,"Kennedy Space Center, Florida, USA",1963-10-21,09:55,Saturn V,Explorer Mission 38,Retired,117.6,Prelaunch Failure,USA,1963,10,1960s,True
+RVSN USSR,"Kapustin Yar, Russia",1963-11-24,05:55,N1,Vostok 3,Retired,74.7,Success,USSR/Russia,1963,11,1960s,True
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1963-12-06,01:00,R-7 Semyorka,Molniya-1981,Retired,,Success,USSR/Russia,1963,12,1960s,True
+NASA,"Wallops Flight Facility, Virginia, USA",1963-12-06,02:05,Delta IV Heavy,Mercury 20,Retired,86.3,Partial Failure,USA,1963,12,1960s,True
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1963-12-17,10:20,Sputnik,Kosmos-1992,Retired,57.3,Success,USSR/Russia,1963,12,1960s,True
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1964-01-04,09:05,Soyuz-2.1a,Luna 25,Retired,177.7,Failure,USSR/Russia,1964,1,1960s,True
+NASA,"Kennedy Space Center, Florida, USA",1964-01-14,01:10,Space Shuttle,Explorer Mission 23,Retired,31.5,Prelaunch Failure,USA,1964,1,1960s,True
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1964-01-22,06:45,Voskhod,Sputnik 45,Retired,29.3,Success,USSR/Russia,1964,1,1960s,True
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1964-03-25,14:20,R-7 Semyorka,Luna 6,Retired,36.1,Success,USSR/Russia,1964,3,1960s,True
+NASA,"Wallops Flight Facility, Virginia, USA",1964-04-02,13:50,Saturn V,Voyager Mission 20,Retired,58.2,Success,USA,1964,4,1960s,True
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1964-05-25,06:05,Tsyklon-2,Vostok 34,Retired,101.1,Success,USSR/Russia,1964,5,1960s,True
+NASA,"Wallops Flight Facility, Virginia, USA",1964-07-25,21:50,Saturn IB,Pioneer Mission 6,Retired,79.7,Success,USA,1964,7,1960s,True
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1964-08-14,00:30,Proton-K,Molniya-1978,Retired,30.1,Partial Failure,USSR/Russia,1964,8,1960s,True
+NASA,"Vandenberg, California, USA",1964-09-16,22:30,Atlas LV-3B,STS-10,Retired,43.3,Partial Failure,USA,1964,9,1960s,True
+NASA,"Kennedy Space Center, Florida, USA",1964-09-17,05:20,Saturn I,Explorer Mission 15,Retired,16.2,Success,USA,1964,9,1960s,True
+RVSN USSR,"Kapustin Yar, Russia",1964-09-22,20:50,Rokot,Kosmos-1976,Retired,,Success,USSR/Russia,1964,9,1960s,True
+RVSN USSR,"Kapustin Yar, Russia",1964-10-07,02:20,Rokot,Vostok 15,Retired,42.5,Success,USSR/Russia,1964,10,1960s,True
+RVSN USSR,"Kapustin Yar, Russia",1964-10-23,02:25,R-7 Semyorka,Salyut 5,Retired,48.3,Failure,USSR/Russia,1964,10,1960s,True
+RVSN USSR,"Kapustin Yar, Russia",1965-02-06,09:30,Soyuz-2.1a,Soyuz 33,Retired,77.5,Failure,USSR/Russia,1965,2,1960s,True
+RVSN USSR,"Kapustin Yar, Russia",1965-02-06,20:05,N1,Luna 45,Retired,102.5,Failure,USSR/Russia,1965,2,1960s,True
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1965-02-24,08:10,Soyuz-2.1a,Molniya-1958,Retired,158.5,Success,USSR/Russia,1965,2,1960s,True
+RVSN USSR,"Kapustin Yar, Russia",1965-02-24,08:50,Soyuz-U,Soyuz 38,Retired,37.5,Prelaunch Failure,USSR/Russia,1965,2,1960s,True
+NASA,"Kennedy Space Center, Florida, USA",1965-02-27,20:55,Atlas LV-3B,Explorer Mission 29,Retired,,Success,USA,1965,2,1960s,True
+RVSN USSR,"Kapustin Yar, Russia",1965-03-04,15:25,Soyuz-2.1a,Kosmos-1958,Retired,80.7,Failure,USSR/Russia,1965,3,1960s,True
+NASA,"Wallops Flight Facility, Virginia, USA",1965-03-24,15:30,Saturn V,Apollo 14,Retired,155.0,Failure,USA,1965,3,1960s,True
+NASA,"Kennedy Space Center, Florida, USA",1965-04-23,13:10,Saturn I,Mercury 17,Retired,,Success,USA,1965,4,1960s,True
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1965-06-05,11:20,N1,Luna 19,Retired,34.7,Prelaunch Failure,USSR/Russia,1965,6,1960s,True
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1965-06-20,12:00,N1,Salyut 35,Retired,76.8,Failure,USSR/Russia,1965,6,1960s,True
+NASA,"Cape Canaveral, Florida, USA",1965-07-05,10:55,Redstone,Gemini 12,Retired,45.8,Success,USA,1965,7,1960s,True
+NASA,"Vandenberg, California, USA",1965-09-02,12:45,Saturn I,Pioneer Mission 11,Retired,43.5,Failure,USA,1965,9,1960s,True
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1965-09-08,16:50,Molniya-M,Molniya-1976,Retired,110.8,Partial Failure,USSR/Russia,1965,9,1960s,True
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1965-09-11,15:05,Voskhod,Salyut 22,Retired,64.2,Success,USSR/Russia,1965,9,1960s,True
+RVSN USSR,"Kapustin Yar, Russia",1965-09-22,16:00,Vostok-K,Luna 16,Retired,28.9,Prelaunch Failure,USSR/Russia,1965,9,1960s,True
+NASA,"Kennedy Space Center, Florida, USA",1965-10-04,00:15,Minotaur I,STS-03,Retired,,Prelaunch Failure,USA,1965,10,1960s,True
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1965-10-24,12:55,Proton-K,Kosmos-1962,Retired,61.0,Failure,USSR/Russia,1965,10,1960s,True
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1965-11-04,22:05,N1,Salyut 28,Retired,72.4,Success,USSR/Russia,1965,11,1960s,True
+NASA,"Vandenberg, California, USA",1965-11-22,14:45,Minotaur I,Explorer Mission 31,Retired,31.4,Failure,USA,1965,11,1960s,True
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1965-12-19,04:55,Soyuz-U,Sputnik 27,Retired,35.7,Success,USSR/Russia,1965,12,1960s,True
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1966-01-10,06:00,Soyuz-U,Soyuz 11,Retired,82.1,Success,USSR/Russia,1966,1,1960s,True
+RVSN USSR,"Kapustin Yar, Russia",1966-01-25,13:30,Molniya-M,Voskhod 15,Retired,,Success,USSR/Russia,1966,1,1960s,True
+RVSN USSR,"Kapustin Yar, Russia",1966-02-11,04:05,Proton-K,Vostok 17,Retired,,Success,USSR/Russia,1966,2,1960s,True
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1966-02-24,14:30,Sputnik,Salyut 4,Retired,92.1,Failure,USSR/Russia,1966,2,1960s,True
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1966-02-27,09:35,Strela,Luna 36,Retired,54.1,Prelaunch Failure,USSR/Russia,1966,2,1960s,True
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1966-03-23,07:15,Molniya-M,Luna 40,Retired,,Success,USSR/Russia,1966,3,1960s,True
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1966-04-26,10:20,Strela,Soyuz 2,Retired,,Success,USSR/Russia,1966,4,1960s,True
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1966-05-07,14:55,Tsyklon-2,Soyuz 32,Retired,221.3,Success,USSR/Russia,1966,5,1960s,True
+RVSN USSR,"Kapustin Yar, Russia",1966-06-03,20:20,Zenit-2,Vostok 33,Retired,74.9,Success,USSR/Russia,1966,6,1960s,True
+NASA,"Wallops Flight Facility, Virginia, USA",1966-06-07,10:15,Saturn I,Apollo 15,Retired,197.4,Failure,USA,1966,6,1960s,True
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1966-07-02,23:55,Molniya-M,Luna 5,Retired,80.5,Success,USSR/Russia,1966,7,1960s,True
+NASA,"Wallops Flight Facility, Virginia, USA",1966-07-08,12:20,Minotaur I,STS-07,Retired,51.3,Partial Failure,USA,1966,7,1960s,True
+RVSN USSR,"Kapustin Yar, Russia",1966-07-22,11:45,Soyuz-U,Luna 30,Retired,46.8,Success,USSR/Russia,1966,7,1960s,True
+RVSN USSR,"Kapustin Yar, Russia",1966-10-08,06:40,Zenit-2,Sputnik 41,Retired,,Partial Failure,USSR/Russia,1966,10,1960s,True
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1966-10-28,12:25,Soyuz-U,Vostok 24,Retired,90.5,Failure,USSR/Russia,1966,10,1960s,True
+NASA,"Wallops Flight Facility, Virginia, USA",1966-11-01,05:25,Atlas-Agena,Atlas Mission 17,Retired,,Success,USA,1966,11,1960s,True
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1966-11-20,17:55,R-7 Semyorka,Vostok 40,Retired,137.8,Success,USSR/Russia,1966,11,1960s,True
+NASA,"Vandenberg, California, USA",1966-11-28,15:35,Atlas-Agena,Pioneer Mission 8,Retired,,Success,USA,1966,11,1960s,True
+NASA,"Vandenberg, California, USA",1966-12-11,21:20,Atlas LV-3B,STS-16,Retired,41.1,Failure,USA,1966,12,1960s,True
+NASA,"Kennedy Space Center, Florida, USA",1966-12-24,12:40,Delta II,Pioneer Mission 22,Retired,11.5,Success,USA,1966,12,1960s,True
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1967-01-01,15:50,Rokot,Sputnik 10,Retired,,Success,USSR/Russia,1967,1,1960s,True
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1967-01-11,22:50,Proton-K,Molniya-1977,Retired,57.4,Success,USSR/Russia,1967,1,1960s,True
+RVSN USSR,"Kapustin Yar, Russia",1967-01-21,09:35,Rokot,Molniya-1999,Retired,110.8,Success,USSR/Russia,1967,1,1960s,True
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1967-02-12,01:05,Proton-K,Salyut 18,Retired,43.7,Success,USSR/Russia,1967,2,1960s,True
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1967-02-16,20:45,Rokot,Vostok 1,Retired,44.7,Prelaunch Failure,USSR/Russia,1967,2,1960s,True
+RVSN USSR,"Kapustin Yar, Russia",1967-02-22,18:10,Strela,Molniya-1975,Retired,,Success,USSR/Russia,1967,2,1960s,True
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1967-02-25,17:05,N1,Salyut 3,Retired,,Success,USSR/Russia,1967,2,1960s,True
+NASA,"Cape Canaveral, Florida, USA",1967-03-01,20:10,Redstone,Voyager Mission 7,Retired,,Success,USA,1967,3,1960s,True
+NASA,"Vandenberg, California, USA",1967-06-19,14:55,Atlas V,Apollo 20,Retired,67.1,Success,USA,1967,6,1960s,True
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1967-06-21,08:25,Sputnik,Salyut 33,Retired,,Failure,USSR/Russia,1967,6,1960s,True
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1967-07-17,20:55,Tsyklon-2,Luna 7,Retired,121.8,Success,USSR/Russia,1967,7,1960s,True
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1967-07-24,01:10,Strela,Sputnik 40,Retired,55.0,Partial Failure,USSR/Russia,1967,7,1960s,True
+NASA,"Vandenberg, California, USA",1967-08-06,18:55,Delta II,STS-08,Retired,126.1,Success,USA,1967,8,1960s,True
+RVSN USSR,"Kapustin Yar, Russia",1967-08-06,23:05,Zenit-2,Kosmos-1980,Retired,146.9,Success,USSR/Russia,1967,8,1960s,True
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1967-08-26,18:10,N1,Kosmos-1981,Retired,145.8,Success,USSR/Russia,1967,8,1960s,True
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1967-10-05,11:10,Vostok-K,Vostok 31,Retired,61.8,Success,USSR/Russia,1967,10,1960s,True
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1967-10-15,07:45,Soyuz-FG,Sputnik 19,Retired,,Partial Failure,USSR/Russia,1967,10,1960s,True
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1967-12-17,22:00,Proton-M,Vostok 5,Retired,156.2,Failure,USSR/Russia,1967,12,1960s,True
+NASA,"Wallops Flight Facility, Virginia, USA",1967-12-26,22:45,Redstone,Apollo 1,Retired,83.5,Success,USA,1967,12,1960s,True
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1968-01-04,03:25,Soyuz-FG,Soyuz 6,Retired,131.8,Success,USSR/Russia,1968,1,1960s,True
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1968-01-19,09:55,Soyuz-FG,Vostok 38,Retired,90.9,Success,USSR/Russia,1968,1,1960s,True
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1968-01-27,00:05,Strela,Sputnik 5,Retired,55.1,Success,USSR/Russia,1968,1,1960s,True
+NASA,"Wallops Flight Facility, Virginia, USA",1968-01-27,06:35,Delta IV Heavy,Mercury 14,Retired,92.4,Success,USA,1968,1,1960s,True
+NASA,"Wallops Flight Facility, Virginia, USA",1968-02-16,14:15,Redstone,Atlas Mission 8,Retired,294.7,Success,USA,1968,2,1960s,True
+RVSN USSR,"Kapustin Yar, Russia",1968-04-07,12:05,Rokot,Kosmos-1993,Retired,18.4,Failure,USSR/Russia,1968,4,1960s,True
+NASA,"Kennedy Space Center, Florida, USA",1968-04-08,03:35,Atlas-Agena,Voyager Mission 13,Retired,52.9,Success,USA,1968,4,1960s,True
+NASA,"Wallops Flight Facility, Virginia, USA",1968-04-28,18:50,Saturn I,Mercury 23,Retired,86.7,Success,USA,1968,4,1960s,True
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1968-05-15,17:40,Energia,Molniya-1980,Retired,95.9,Success,USSR/Russia,1968,5,1960s,True
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1968-05-19,18:25,Strela,Molniya-1994,Retired,56.3,Success,USSR/Russia,1968,5,1960s,True
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1968-08-08,06:05,R-7 Semyorka,Sputnik 36,Retired,500.0,Success,USSR/Russia,1968,8,1960s,True
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1968-08-11,16:15,Voskhod,Vostok 39,Retired,40.7,Failure,USSR/Russia,1968,8,1960s,True
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1968-08-19,07:15,Zenit-2,Voskhod 14,Retired,199.2,Success,USSR/Russia,1968,8,1960s,True
+RVSN USSR,"Kapustin Yar, Russia",1968-09-26,03:15,Rokot,Salyut 24,Retired,37.3,Success,USSR/Russia,1968,9,1960s,True
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1968-10-02,22:15,Energia,Voskhod 4,Retired,80.5,Success,USSR/Russia,1968,10,1960s,True
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1968-10-07,08:55,Soyuz-FG,Voskhod 22,Retired,14.1,Success,USSR/Russia,1968,10,1960s,True
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1968-10-24,22:40,Tsyklon-2,Salyut 30,Retired,190.7,Success,USSR/Russia,1968,10,1960s,True
+RVSN USSR,"Kapustin Yar, Russia",1968-10-28,06:40,Molniya-M,Kosmos-1959,Retired,37.0,Success,USSR/Russia,1968,10,1960s,True
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1968-11-09,22:00,Vostok-K,Molniya-1972,Retired,64.1,Success,USSR/Russia,1968,11,1960s,True
+RVSN USSR,"Kapustin Yar, Russia",1968-11-14,08:10,Energia,Salyut 10,Retired,32.4,Success,USSR/Russia,1968,11,1960s,True
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1968-11-24,00:45,Soyuz-2.1a,Molniya-1984,Retired,157.6,Partial Failure,USSR/Russia,1968,11,1960s,True
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1968-12-04,18:15,Molniya-M,Molniya-1971,Retired,139.8,Failure,USSR/Russia,1968,12,1960s,True
+NASA,"Vandenberg, California, USA",1968-12-25,10:05,Delta II,Explorer Mission 12,Retired,84.6,Success,USA,1968,12,1960s,True
+NASA,"Wallops Flight Facility, Virginia, USA",1969-02-04,04:35,Atlas V,Apollo 6,Retired,134.6,Success,USA,1969,2,1960s,True
+NASA,"Kennedy Space Center, Florida, USA",1969-02-26,21:10,Space Shuttle,Voyager Mission 22,Retired,113.1,Success,USA,1969,2,1960s,True
+NASA,"Vandenberg, California, USA",1969-03-10,23:20,Atlas-Agena,Mercury 5,Retired,63.5,Failure,USA,1969,3,1960s,True
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1969-03-14,17:25,Strela,Sputnik 11,Retired,40.4,Failure,USSR/Russia,1969,3,1960s,True
+RVSN USSR,"Kapustin Yar, Russia",1969-04-12,09:15,Energia,Soyuz 34,Retired,51.0,Success,USSR/Russia,1969,4,1960s,True
+NASA,"Vandenberg, California, USA",1969-04-23,15:15,Atlas-Agena,Voyager Mission 21,Retired,40.4,Failure,USA,1969,4,1960s,True
+NASA,"Vandenberg, California, USA",1969-05-05,19:55,Atlas-Agena,Mercury 4,Retired,80.7,Success,USA,1969,5,1960s,True
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1969-05-08,15:30,Zenit-2,Kosmos-1994,Retired,101.0,Success,USSR/Russia,1969,5,1960s,True
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1969-06-03,10:45,Molniya-M,Soyuz 9,Retired,89.7,Success,USSR/Russia,1969,6,1960s,True
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1969-07-24,07:10,Voskhod,Luna 14,Retired,94.3,Partial Failure,USSR/Russia,1969,7,1960s,True
+NASA,"Kennedy Space Center, Florida, USA",1969-08-07,04:40,Atlas V,Voyager Mission 3,Retired,91.3,Success,USA,1969,8,1960s,True
+NASA,"Vandenberg, California, USA",1969-08-14,23:00,Saturn I,Atlas Mission 15,Retired,78.8,Success,USA,1969,8,1960s,True
+RVSN USSR,"Kapustin Yar, Russia",1969-08-24,20:30,Proton-K,Salyut 40,Retired,,Success,USSR/Russia,1969,8,1960s,True
+RVSN USSR,"Kapustin Yar, Russia",1969-09-11,08:40,Strela,Salyut 14,Retired,92.2,Success,USSR/Russia,1969,9,1960s,True
+NASA,"Wallops Flight Facility, Virginia, USA",1969-11-17,13:05,Minotaur I,Explorer Mission 4,Retired,20.3,Success,USA,1969,11,1960s,True
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1969-11-21,14:05,Sputnik,Vostok 11,Retired,20.6,Success,USSR/Russia,1969,11,1960s,True
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1969-11-22,16:35,Voskhod,Molniya-1982,Retired,48.5,Success,USSR/Russia,1969,11,1960s,True
+RVSN USSR,"Kapustin Yar, Russia",1970-01-01,12:15,Energia,Kosmos-1996,Retired,31.0,Success,USSR/Russia,1970,1,1970s,True
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1970-01-23,01:45,Zenit-2,Salyut 12,Retired,78.9,Success,USSR/Russia,1970,1,1970s,True
+NASA,"Kennedy Space Center, Florida, USA",1970-02-05,08:00,Space Shuttle,Explorer Mission 17,Retired,30.9,Success,USA,1970,2,1970s,True
+NASA,"Kennedy Space Center, Florida, USA",1970-02-18,03:20,Delta IV Heavy,STS-21,Retired,,Partial Failure,USA,1970,2,1970s,True
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1970-02-28,01:25,Voskhod,Sputnik 44,Retired,29.7,Success,USSR/Russia,1970,2,1970s,True
+RVSN USSR,"Kapustin Yar, Russia",1970-03-03,04:20,Proton-K,Luna 27,Retired,99.9,Success,USSR/Russia,1970,3,1970s,True
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1970-03-09,11:35,Tsyklon-2,Vostok 35,Retired,114.3,Failure,USSR/Russia,1970,3,1970s,True
+NASA,"Wallops Flight Facility, Virginia, USA",1970-07-14,19:45,Delta IV Heavy,Explorer Mission 35,Retired,111.4,Success,USA,1970,7,1970s,True
+RVSN USSR,"Kapustin Yar, Russia",1970-07-17,12:30,Soyuz-2.1a,Sputnik 13,Retired,91.0,Prelaunch Failure,USSR/Russia,1970,7,1970s,True
+NASA,"Wallops Flight Facility, Virginia, USA",1970-08-02,17:20,Redstone,Pioneer Mission 7,Retired,52.6,Success,USA,1970,8,1970s,True
+NASA,"Cape Canaveral, Florida, USA",1970-08-06,08:35,Saturn I,Explorer Mission 30,Retired,66.6,Success,USA,1970,8,1970s,True
+NASA,"Cape Canaveral, Florida, USA",1970-08-11,23:05,Titan II GLV,Voyager Mission 11,Retired,70.4,Failure,USA,1970,8,1970s,True
+RVSN USSR,"Kapustin Yar, Russia",1970-09-26,15:15,Energia,Kosmos-1963,Retired,64.7,Success,USSR/Russia,1970,9,1970s,True
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1970-11-16,10:35,Tsyklon-2,Kosmos-1978,Retired,49.4,Success,USSR/Russia,1970,11,1970s,True
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1970-11-25,20:30,Strela,Sputnik 28,Retired,54.6,Success,USSR/Russia,1970,11,1970s,True
+NASA,"Kennedy Space Center, Florida, USA",1970-12-03,19:50,Delta II,Pioneer Mission 4,Retired,40.7,Success,USA,1970,12,1970s,True
+NASA,"Kennedy Space Center, Florida, USA",1970-12-16,20:15,Saturn IB,Gemini 8,Retired,49.4,Success,USA,1970,12,1970s,True
+NASA,"Kennedy Space Center, Florida, USA",1971-01-15,02:45,Atlas LV-3B,Mercury 7,Retired,177.6,Success,USA,1971,1,1970s,True
+RVSN USSR,"Kapustin Yar, Russia",1971-02-03,12:25,Soyuz-FG,Luna 26,Retired,35.8,Success,USSR/Russia,1971,2,1970s,True
+NASA,"Vandenberg, California, USA",1971-02-12,12:00,Saturn I,Mercury 10,Retired,,Success,USA,1971,2,1970s,True
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1971-02-26,23:00,Rokot,Soyuz 23,Retired,92.9,Success,USSR/Russia,1971,2,1970s,True
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1971-03-06,07:45,Zenit-2,Molniya-1962,Retired,242.1,Success,USSR/Russia,1971,3,1970s,True
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1971-03-12,06:05,Vostok-K,Voskhod 12,Retired,,Success,USSR/Russia,1971,3,1970s,True
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1971-03-24,14:05,Proton-K,Sputnik 42,Retired,42.1,Partial Failure,USSR/Russia,1971,3,1970s,True
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1971-04-19,09:00,N1,Voskhod 24,Retired,81.1,Prelaunch Failure,USSR/Russia,1971,4,1970s,True
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1971-05-12,07:05,N1,Vostok 12,Retired,114.8,Success,USSR/Russia,1971,5,1970s,True
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1971-07-04,02:50,Soyuz-FG,Kosmos-1985,Retired,95.5,Partial Failure,USSR/Russia,1971,7,1970s,True
+RVSN USSR,"Kapustin Yar, Russia",1971-08-12,08:30,Zenit-2,Sputnik 31,Retired,26.5,Success,USSR/Russia,1971,8,1970s,True
+RVSN USSR,"Kapustin Yar, Russia",1971-11-10,14:25,Molniya-M,Luna 24,Retired,43.7,Success,USSR/Russia,1971,11,1970s,True
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1971-12-10,07:05,Soyuz-U,Soyuz 36,Retired,80.4,Success,USSR/Russia,1971,12,1970s,True
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1972-01-02,06:50,Rokot,Molniya-1993,Retired,106.2,Success,USSR/Russia,1972,1,1970s,True
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1972-01-27,23:55,Tsyklon-2,Molniya-1992,Retired,28.3,Success,USSR/Russia,1972,1,1970s,True
+RVSN USSR,"Kapustin Yar, Russia",1972-02-19,06:25,Strela,Soyuz 5,Retired,33.4,Partial Failure,USSR/Russia,1972,2,1970s,True
+RVSN USSR,"Kapustin Yar, Russia",1972-02-20,03:55,Strela,Salyut 16,Retired,77.8,Success,USSR/Russia,1972,2,1970s,True
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1972-03-26,23:40,R-7 Semyorka,Sputnik 35,Retired,,Success,USSR/Russia,1972,3,1970s,True
+NASA,"Cape Canaveral, Florida, USA",1972-04-06,05:30,Delta II,Explorer Mission 20,Retired,82.0,Partial Failure,USA,1972,4,1970s,True
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1972-06-08,01:05,Soyuz-U,Kosmos-1999,Retired,96.8,Success,USSR/Russia,1972,6,1970s,True
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1972-06-13,09:55,N1,Kosmos-1982,Retired,24.2,Failure,USSR/Russia,1972,6,1970s,True
+RVSN USSR,"Kapustin Yar, Russia",1972-06-14,03:15,Soyuz-2.1a,Luna 13,Retired,98.8,Success,USSR/Russia,1972,6,1970s,True
+RVSN USSR,"Kapustin Yar, Russia",1972-06-28,14:10,R-7 Semyorka,Luna 29,Retired,88.2,Failure,USSR/Russia,1972,6,1970s,True
+RVSN USSR,"Kapustin Yar, Russia",1972-07-01,08:40,Voskhod,Salyut 36,Retired,34.7,Failure,USSR/Russia,1972,7,1970s,True
+NASA,"Kennedy Space Center, Florida, USA",1972-07-06,20:00,Atlas V,Pioneer Mission 18,Retired,69.8,Failure,USA,1972,7,1970s,True
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1972-07-18,23:30,Proton-K,Kosmos-1968,Retired,108.1,Failure,USSR/Russia,1972,7,1970s,True
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1972-08-12,04:20,Energia,Sputnik 1,Retired,,Success,USSR/Russia,1972,8,1970s,True
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1972-08-27,07:45,Energia,Sputnik 30,Retired,192.0,Success,USSR/Russia,1972,8,1970s,True
+RVSN USSR,"Kapustin Yar, Russia",1972-09-13,20:30,Soyuz-2.1a,Salyut 26,Retired,93.8,Success,USSR/Russia,1972,9,1970s,True
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1972-09-15,13:10,Vostok-K,Molniya-1966,Retired,21.4,Success,USSR/Russia,1972,9,1970s,True
+CASC,"Xichang Satellite Launch Center, China",1972-09-21,03:45,Long March 2F,Chang'e 9,Retired,146.7,Success,China,1972,9,1970s,True
+NASA,"Kennedy Space Center, Florida, USA",1972-10-22,05:40,Delta IV Heavy,Voyager Mission 5,Retired,76.7,Success,USA,1972,10,1970s,True
+NASA,"Vandenberg, California, USA",1972-10-25,22:45,Saturn IB,Mercury 3,Retired,326.3,Success,USA,1972,10,1970s,True
+NASA,"Kennedy Space Center, Florida, USA",1972-11-15,17:45,Titan II GLV,Apollo 12,Retired,,Success,USA,1972,11,1970s,True
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1972-12-08,03:45,Sputnik,Salyut 27,Retired,163.9,Success,USSR/Russia,1972,12,1970s,True
+RVSN USSR,"Kapustin Yar, Russia",1973-02-11,00:40,Zenit-2,Kosmos-1964,Retired,,Failure,USSR/Russia,1973,2,1970s,True
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1973-02-25,22:40,R-7 Semyorka,Kosmos-2003,Retired,344.0,Failure,USSR/Russia,1973,2,1970s,True
+RVSN USSR,"Kapustin Yar, Russia",1973-03-07,03:50,Rokot,Soyuz 18,Retired,104.3,Success,USSR/Russia,1973,3,1970s,True
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1973-03-14,02:15,Energia,Kosmos-2002,Retired,153.8,Success,USSR/Russia,1973,3,1970s,True
+RVSN USSR,"Kapustin Yar, Russia",1973-04-12,07:45,Soyuz-U,Vostok 41,Retired,103.4,Partial Failure,USSR/Russia,1973,4,1970s,True
+NASA,"Kennedy Space Center, Florida, USA",1973-05-04,20:50,Saturn IB,Mercury 13,Retired,89.1,Success,USA,1973,5,1970s,True
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1973-05-10,16:55,Voskhod,Voskhod 2,Retired,31.7,Success,USSR/Russia,1973,5,1970s,True
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1973-06-08,00:25,Vostok-K,Sputnik 21,Retired,19.2,Success,USSR/Russia,1973,6,1970s,True
+ISRO,"Satish Dhawan Space Centre, Sriharikota, India",1973-06-11,22:05,SLV-3,Cartosat 4,Retired,75.0,Success,India,1973,6,1970s,True
+RVSN USSR,"Kapustin Yar, Russia",1973-06-20,07:45,Voskhod,Soyuz 1,Retired,26.2,Success,USSR/Russia,1973,6,1970s,True
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1973-06-26,17:00,Molniya-M,Kosmos-1987,Retired,54.6,Failure,USSR/Russia,1973,6,1970s,True
+NASA,"Kennedy Space Center, Florida, USA",1973-07-05,14:50,Saturn IB,Pioneer Mission 13,Retired,54.2,Success,USA,1973,7,1970s,True
+NASA,"Vandenberg, California, USA",1973-07-27,13:10,Saturn I,Explorer Mission 1,Retired,15.5,Success,USA,1973,7,1970s,True
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1973-09-04,15:15,Soyuz-2.1a,Luna 34,Retired,47.9,Success,USSR/Russia,1973,9,1970s,True
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1973-09-05,22:05,Rokot,Voskhod 5,Retired,67.2,Success,USSR/Russia,1973,9,1970s,True
+CASC,"Xichang Satellite Launch Center, China",1973-09-13,18:25,Long March 6,Shenzhou 8,Retired,44.6,Success,China,1973,9,1970s,True
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1973-10-08,13:30,Strela,Kosmos-1960,Retired,,Success,USSR/Russia,1973,10,1970s,True
+RVSN USSR,"Kapustin Yar, Russia",1973-10-19,15:25,Proton-K,Molniya-1965,Retired,85.7,Success,USSR/Russia,1973,10,1970s,True
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1973-11-01,01:40,Vostok-K,Molniya-1991,Retired,70.6,Failure,USSR/Russia,1973,11,1970s,True
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1973-11-20,11:00,Soyuz-U,Luna 35,Retired,77.8,Success,USSR/Russia,1973,11,1970s,True
+NASA,"Vandenberg, California, USA",1973-12-03,11:00,Delta II,Mercury 18,Retired,,Partial Failure,USA,1973,12,1970s,True
+RVSN USSR,"Kapustin Yar, Russia",1973-12-17,01:20,Rokot,Salyut 11,Retired,112.7,Success,USSR/Russia,1973,12,1970s,True
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1973-12-21,04:30,Soyuz-FG,Molniya-1995,Retired,100.8,Partial Failure,USSR/Russia,1973,12,1970s,True
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1974-01-14,13:45,Soyuz-FG,Soyuz 26,Retired,293.8,Success,USSR/Russia,1974,1,1970s,True
+NASA,"Kennedy Space Center, Florida, USA",1974-02-14,05:20,Atlas-Agena,Mercury 11,Retired,35.0,Success,USA,1974,2,1970s,True
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1974-04-17,09:40,Zenit-2,Salyut 32,Retired,47.7,Success,USSR/Russia,1974,4,1970s,True
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1974-06-27,14:55,Proton-K,Salyut 31,Retired,,Partial Failure,USSR/Russia,1974,6,1970s,True
+NASA,"Wallops Flight Facility, Virginia, USA",1974-07-07,10:50,Delta IV Heavy,Voyager Mission 23,Retired,68.9,Success,USA,1974,7,1970s,True
+RVSN USSR,"Kapustin Yar, Russia",1974-07-13,09:15,Soyuz-2.1a,Vostok 25,Retired,172.6,Partial Failure,USSR/Russia,1974,7,1970s,True
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1974-07-26,13:25,Soyuz-U,Molniya-1985,Retired,88.9,Success,USSR/Russia,1974,7,1970s,True
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1974-08-08,06:45,Molniya-M,Sputnik 26,Retired,79.9,Success,USSR/Russia,1974,8,1970s,True
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1974-08-14,01:15,N1,Voskhod 6,Retired,96.2,Success,USSR/Russia,1974,8,1970s,True
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1974-09-08,07:30,N1,Kosmos-1969,Retired,110.5,Success,USSR/Russia,1974,9,1970s,True
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1974-09-10,05:55,R-7 Semyorka,Soyuz 42,Retired,,Partial Failure,USSR/Russia,1974,9,1970s,True
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1974-09-23,03:20,N1,Vostok 30,Retired,139.3,Prelaunch Failure,USSR/Russia,1974,9,1970s,True
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1974-09-26,04:35,Soyuz-U,Voskhod 13,Retired,112.2,Success,USSR/Russia,1974,9,1970s,True
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1974-10-15,10:35,N1,Vostok 36,Retired,62.8,Success,USSR/Russia,1974,10,1970s,True
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1974-10-26,21:05,Rokot,Soyuz 37,Retired,46.8,Success,USSR/Russia,1974,10,1970s,True
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1974-11-01,10:30,Soyuz-U,Kosmos-1972,Retired,67.3,Success,USSR/Russia,1974,11,1970s,True
+NASA,"Wallops Flight Facility, Virginia, USA",1974-11-08,00:45,Atlas-Agena,Apollo 10,Retired,,Prelaunch Failure,USA,1974,11,1970s,True
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1974-11-14,18:20,Soyuz-U,Salyut 2,Retired,97.2,Success,USSR/Russia,1974,11,1970s,True
+NASA,"Kennedy Space Center, Florida, USA",1974-12-13,00:35,Saturn I,Pioneer Mission 15,Retired,37.6,Partial Failure,USA,1974,12,1970s,True
+NASA,"Kennedy Space Center, Florida, USA",1975-03-23,04:25,Atlas LV-3B,Apollo 8,Retired,,Success,USA,1975,3,1970s,True
+RVSN USSR,"Kapustin Yar, Russia",1975-03-24,15:05,N1,Soyuz 10,Retired,199.4,Failure,USSR/Russia,1975,3,1970s,True
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1975-04-07,23:45,Strela,Kosmos-1984,Retired,36.6,Success,USSR/Russia,1975,4,1970s,True
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1975-04-18,03:35,Soyuz-2.1a,Molniya-1983,Retired,41.8,Success,USSR/Russia,1975,4,1970s,True
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1975-05-16,08:05,Energia,Vostok 16,Retired,162.8,Success,USSR/Russia,1975,5,1970s,True
+ESA,"Guiana Space Centre, Kourou, France",1975-05-21,05:45,Vega,Copernicus 2,Retired,57.2,Success,Europe,1975,5,1970s,True
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1975-07-23,00:20,Molniya-M,Voskhod 3,Retired,63.0,Success,USSR/Russia,1975,7,1970s,True
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1975-08-11,17:25,Energia,Sputnik 25,Retired,,Failure,USSR/Russia,1975,8,1970s,True
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1975-09-09,12:55,Energia,Soyuz 41,Retired,56.3,Success,USSR/Russia,1975,9,1970s,True
+NASA,"Cape Canaveral, Florida, USA",1975-09-12,06:40,Saturn V,STS-04,Retired,,Success,USA,1975,9,1970s,True
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1975-10-05,13:35,Soyuz-U,Salyut 17,Retired,,Partial Failure,USSR/Russia,1975,10,1970s,True
+RVSN USSR,"Kapustin Yar, Russia",1975-10-06,10:55,Soyuz-U,Sputnik 37,Retired,382.8,Success,USSR/Russia,1975,10,1970s,True
+RVSN USSR,"Kapustin Yar, Russia",1975-10-10,13:00,Soyuz-2.1a,Sputnik 51,Retired,45.9,Prelaunch Failure,USSR/Russia,1975,10,1970s,True
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1975-10-20,10:25,Vostok-K,Luna 31,Retired,118.5,Success,USSR/Russia,1975,10,1970s,True
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1975-12-09,15:15,R-7 Semyorka,Molniya-1969,Retired,60.6,Success,USSR/Russia,1975,12,1970s,True
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1975-12-18,19:40,Proton-M,Kosmos-2004,Retired,31.4,Success,USSR/Russia,1975,12,1970s,True
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1975-12-24,04:45,Soyuz-2.1a,Soyuz 7,Retired,44.2,Success,USSR/Russia,1975,12,1970s,True
+NASA,"Wallops Flight Facility, Virginia, USA",1976-01-25,11:50,Titan II GLV,Gemini 4,Retired,57.2,Success,USA,1976,1,1970s,False
+RVSN USSR,"Kapustin Yar, Russia",1976-02-04,04:50,Molniya-M,Salyut 29,Retired,110.1,Success,USSR/Russia,1976,2,1970s,False
+RVSN USSR,"Kapustin Yar, Russia",1976-02-07,20:15,Energia,Soyuz 16,Retired,91.6,Success,USSR/Russia,1976,2,1970s,False
+NASA,"Kennedy Space Center, Florida, USA",1976-02-25,00:40,Atlas LV-3B,Voyager Mission 17,Retired,24.6,Success,USA,1976,2,1970s,False
+RVSN USSR,"Kapustin Yar, Russia",1976-02-25,18:55,Soyuz-FG,Molniya-1979,Retired,104.8,Success,USSR/Russia,1976,2,1970s,False
+CASC,"Xichang Satellite Launch Center, China",1976-03-15,14:20,Long March 3A,Long March 3A Demo 17,Retired,,Success,China,1976,3,1970s,False
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1976-06-14,17:45,Zenit-2,Molniya-1963,Retired,17.0,Success,USSR/Russia,1976,6,1970s,False
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1976-06-17,15:35,Tsyklon-2,Salyut 8,Retired,56.8,Success,USSR/Russia,1976,6,1970s,False
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1976-09-12,23:00,N1,Luna 28,Retired,55.2,Success,USSR/Russia,1976,9,1970s,False
+NASA,"Wallops Flight Facility, Virginia, USA",1976-09-19,14:00,Saturn I,Explorer Mission 13,Retired,34.6,Success,USA,1976,9,1970s,False
+NASA,"Vandenberg, California, USA",1976-11-01,04:25,Saturn I,Atlas Mission 6,Retired,,Success,USA,1976,11,1970s,False
+NASA,"Vandenberg, California, USA",1976-11-11,06:10,Saturn V,Explorer Mission 40,Retired,121.7,Success,USA,1976,11,1970s,False
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1976-12-11,15:20,Soyuz-2.1a,Soyuz 22,Retired,123.8,Success,USSR/Russia,1976,12,1970s,False
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1976-12-13,22:30,Vostok-K,Vostok 4,Retired,152.0,Success,USSR/Russia,1976,12,1970s,False
+NASA,"Vandenberg, California, USA",1976-12-27,23:10,Saturn IB,Atlas Mission 1,Retired,35.3,Success,USA,1976,12,1970s,False
+NASA,"Vandenberg, California, USA",1977-05-04,18:20,Saturn V,Apollo 16,Retired,34.8,Failure,USA,1977,5,1970s,False
+RVSN USSR,"Kapustin Yar, Russia",1977-07-04,23:50,Soyuz-2.1a,Sputnik 50,Retired,70.3,Success,USSR/Russia,1977,7,1970s,False
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1977-07-12,03:00,Proton-K,Vostok 14,Retired,150.1,Success,USSR/Russia,1977,7,1970s,False
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1977-07-19,22:05,Energia,Vostok 27,Retired,,Success,USSR/Russia,1977,7,1970s,False
+CASC,"Jiuquan Satellite Launch Center, China",1977-08-12,13:35,Long March 4B,Chang'e 3,Retired,125.2,Failure,China,1977,8,1970s,False
+ISRO,"Satish Dhawan Space Centre, Sriharikota, India",1977-08-15,05:35,PSLV-CA,RISAT 2,Retired,34.7,Success,India,1977,8,1970s,False
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1977-09-04,11:55,Sputnik,Soyuz 24,Retired,66.0,Success,USSR/Russia,1977,9,1970s,False
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1977-09-16,09:00,Proton-M,Soyuz 17,Retired,51.1,Prelaunch Failure,USSR/Russia,1977,9,1970s,False
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1977-09-20,01:50,Voskhod,Luna 39,Retired,98.9,Partial Failure,USSR/Russia,1977,9,1970s,False
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1977-11-18,08:55,Strela,Soyuz 27,Retired,95.0,Failure,USSR/Russia,1977,11,1970s,False
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1977-12-18,15:30,Soyuz-2.1a,Soyuz 31,Retired,33.5,Failure,USSR/Russia,1977,12,1970s,False
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1977-12-23,06:50,Strela,Luna 9,Retired,59.0,Success,USSR/Russia,1977,12,1970s,False
+JAXA,"Tanegashima Space Center, Japan",1978-01-12,20:05,H-II,Epsilon Flight 7,Retired,135.2,Success,Japan,1978,1,1970s,False
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1978-01-25,10:50,Soyuz-U,Molniya-1967,Retired,38.3,Success,USSR/Russia,1978,1,1970s,False
+RVSN USSR,"Kapustin Yar, Russia",1978-02-12,18:35,Zenit-2,Sputnik 12,Retired,118.1,Success,USSR/Russia,1978,2,1970s,False
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1978-02-21,23:55,Voskhod,Kosmos-1995,Retired,255.4,Success,USSR/Russia,1978,2,1970s,False
+RVSN USSR,"Kapustin Yar, Russia",1978-03-18,12:45,Zenit-2,Luna 38,Retired,,Success,USSR/Russia,1978,3,1970s,False
+RVSN USSR,"Kapustin Yar, Russia",1978-04-27,00:25,Energia,Luna 33,Retired,49.4,Partial Failure,USSR/Russia,1978,4,1970s,False
+CASC,"Xichang Satellite Launch Center, China",1978-05-04,14:10,Long March 2F,Shenzhou 13,Retired,49.3,Failure,China,1978,5,1970s,False
+NASA,"Kennedy Space Center, Florida, USA",1978-05-16,19:45,Delta IV Heavy,Explorer Mission 27,Retired,128.3,Success,USA,1978,5,1970s,False
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1978-06-01,23:00,Strela,Soyuz 20,Retired,,Failure,USSR/Russia,1978,6,1970s,False
+CASC,"Xichang Satellite Launch Center, China",1978-07-06,23:40,Long March 1,Tianzhou 18,Retired,90.9,Success,China,1978,7,1970s,False
+RVSN USSR,"Kapustin Yar, Russia",1978-08-08,23:40,Rokot,Sputnik 43,Retired,97.6,Failure,USSR/Russia,1978,8,1970s,False
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1978-08-21,06:45,Voskhod,Kosmos-2005,Retired,39.3,Partial Failure,USSR/Russia,1978,8,1970s,False
+RVSN USSR,"Kapustin Yar, Russia",1978-09-18,02:20,Soyuz-U,Sputnik 2,Retired,95.3,Success,USSR/Russia,1978,9,1970s,False
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1978-09-19,23:10,Soyuz-2.1a,Sputnik 38,Retired,72.1,Success,USSR/Russia,1978,9,1970s,False
+RVSN USSR,"Kapustin Yar, Russia",1978-10-06,15:15,Energia,Vostok 28,Retired,141.3,Success,USSR/Russia,1978,10,1970s,False
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1978-10-22,23:15,Sputnik,Vostok 18,Retired,,Success,USSR/Russia,1978,10,1970s,False
+NASA,"Cape Canaveral, Florida, USA",1978-11-04,10:05,Atlas-Agena,Voyager Mission 26,Retired,60.6,Partial Failure,USA,1978,11,1970s,False
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1978-11-08,19:50,N1,Salyut 38,Retired,50.1,Success,USSR/Russia,1978,11,1970s,False
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1978-12-04,14:00,R-7 Semyorka,Salyut 7,Retired,75.8,Success,USSR/Russia,1978,12,1970s,False
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1978-12-19,11:35,Proton-M,Molniya-1974,Retired,84.5,Failure,USSR/Russia,1978,12,1970s,False
+NASA,"Vandenberg, California, USA",1979-01-18,21:30,Redstone,Explorer Mission 24,Retired,142.6,Failure,USA,1979,1,1970s,False
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1979-02-19,16:50,Proton-M,Kosmos-1966,Retired,63.5,Partial Failure,USSR/Russia,1979,2,1970s,False
+CASC,"Jiuquan Satellite Launch Center, China",1979-04-24,16:10,Long March 2F,Chang'e 16,Retired,25.2,Success,China,1979,4,1970s,False
+ESA,"Guiana Space Centre, Kourou, France",1979-05-11,19:50,Ariane 4,Rosetta 5,Retired,27.4,Success,Europe,1979,5,1970s,False
+RVSN USSR,"Kapustin Yar, Russia",1979-06-04,13:10,Tsyklon-2,Luna 21,Retired,72.4,Success,USSR/Russia,1979,6,1970s,False
+RVSN USSR,"Kapustin Yar, Russia",1979-07-05,05:45,Soyuz-FG,Salyut 21,Retired,59.6,Success,USSR/Russia,1979,7,1970s,False
+ISRO,"Satish Dhawan Space Centre, Sriharikota, India",1979-08-16,12:20,GSLV Mk I,RISAT 1,Retired,133.6,Success,India,1979,8,1970s,False
+RVSN USSR,"Kapustin Yar, Russia",1979-12-21,09:15,Soyuz-U,Molniya-1959,Retired,158.7,Failure,USSR/Russia,1979,12,1970s,False
+Arianespace,"Guiana Space Centre, Kourou, France",1980-01-21,10:50,Ariane 4,Galileo 9,Retired,44.8,Success,Europe,1980,1,1980s,False
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1980-01-23,00:25,Energia,Luna 10,Retired,,Failure,USSR/Russia,1980,1,1980s,False
+NASA,"Vandenberg, California, USA",1980-02-24,08:30,Saturn IB,STS-15,Retired,59.8,Prelaunch Failure,USA,1980,2,1980s,False
+NASA,"Wallops Flight Facility, Virginia, USA",1980-04-01,01:45,Atlas-Agena,Pioneer Mission 10,Retired,59.8,Success,USA,1980,4,1980s,False
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1980-04-06,01:15,Vostok-K,Luna 15,Retired,80.4,Success,USSR/Russia,1980,4,1980s,False
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1980-05-05,18:10,Soyuz-U,Voskhod 9,Retired,97.1,Success,USSR/Russia,1980,5,1980s,False
+ISRO,"Satish Dhawan Space Centre, Sriharikota, India",1980-06-02,01:35,SLV-3,PSLV-C02,Retired,20.3,Partial Failure,India,1980,6,1980s,False
+NASA,"Wallops Flight Facility, Virginia, USA",1980-07-13,18:40,Titan II GLV,Apollo 5,Retired,53.4,Partial Failure,USA,1980,7,1980s,False
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1980-08-11,08:15,Proton-K,Sputnik 52,Retired,,Success,USSR/Russia,1980,8,1980s,False
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1980-08-13,03:35,Molniya-M,Sputnik 3,Retired,164.8,Success,USSR/Russia,1980,8,1980s,False
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1980-08-22,18:40,Proton-M,Molniya-1970,Retired,83.8,Success,USSR/Russia,1980,8,1980s,False
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1980-11-14,03:40,Soyuz-2.1a,Sputnik 47,Retired,108.0,Success,USSR/Russia,1980,11,1980s,False
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1980-12-08,14:10,Sputnik,Kosmos-2000,Retired,,Prelaunch Failure,USSR/Russia,1980,12,1980s,False
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1981-01-05,11:10,Energia,Voskhod 17,Retired,,Success,USSR/Russia,1981,1,1980s,False
+RVSN USSR,"Kapustin Yar, Russia",1981-01-23,14:15,Vostok-K,Voskhod 21,Retired,74.7,Success,USSR/Russia,1981,1,1980s,False
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1981-03-09,08:05,Vostok-K,Sputnik 32,Retired,17.8,Success,USSR/Russia,1981,3,1980s,False
+RVSN USSR,"Kapustin Yar, Russia",1981-06-01,23:20,Voskhod,Kosmos-1977,Retired,78.9,Failure,USSR/Russia,1981,6,1980s,False
+CASC,"Jiuquan Satellite Launch Center, China",1981-06-02,23:05,Long March 4B,Long March 4B Demo 1,Retired,,Success,China,1981,6,1980s,False
+NASA,"Vandenberg, California, USA",1981-06-09,10:15,Delta II,Explorer Mission 5,Retired,44.8,Success,USA,1981,6,1980s,False
+CASC,"Jiuquan Satellite Launch Center, China",1981-06-20,04:35,Long March 3A,Yaogan 8105,Retired,40.4,Success,China,1981,6,1980s,False
+NASA,"Kennedy Space Center, Florida, USA",1981-06-26,02:15,Redstone,Explorer Mission 19,Retired,49.2,Failure,USA,1981,6,1980s,False
+RVSN USSR,"Kapustin Yar, Russia",1981-07-18,10:05,R-7 Semyorka,Kosmos-1967,Retired,56.0,Success,USSR/Russia,1981,7,1980s,False
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1981-08-10,07:00,Sputnik,Soyuz 13,Retired,127.2,Success,USSR/Russia,1981,8,1980s,False
+RVSN USSR,"Kapustin Yar, Russia",1981-08-24,01:00,Proton-K,Sputnik 48,Retired,332.5,Failure,USSR/Russia,1981,8,1980s,False
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1981-08-25,09:30,Zenit-2,Sputnik 20,Retired,95.0,Success,USSR/Russia,1981,8,1980s,False
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1981-09-09,20:20,Energia,Sputnik 22,Retired,218.9,Success,USSR/Russia,1981,9,1980s,False
+NASA,"Cape Canaveral, Florida, USA",1981-09-12,06:05,Space Shuttle,Voyager Mission 2,Retired,64.6,Failure,USA,1981,9,1980s,False
+CASC,"Taiyuan Satellite Launch Center, China",1981-10-17,09:20,Long March 3B,Chang'e 10,Retired,90.0,Success,China,1981,10,1980s,False
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1981-10-17,18:10,Molniya-M,Soyuz 21,Retired,239.8,Success,USSR/Russia,1981,10,1980s,False
+NASA,"Wallops Flight Facility, Virginia, USA",1981-10-23,16:00,Redstone,Apollo 22,Retired,38.2,Success,USA,1981,10,1980s,False
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1981-11-11,07:35,Proton-K,Luna 44,Retired,44.4,Success,USSR/Russia,1981,11,1980s,False
+CASC,"Jiuquan Satellite Launch Center, China",1981-11-14,16:40,Long March 4B,Yaogan 8114,Retired,122.4,Success,China,1981,11,1980s,False
+CASC,"Jiuquan Satellite Launch Center, China",1981-11-25,20:40,Long March 3B,Shenzhou 6,Retired,,Partial Failure,China,1981,11,1980s,False
+CASC,"Jiuquan Satellite Launch Center, China",1981-12-27,01:20,Long March 3B,Gaofen 8106,Retired,127.6,Success,China,1981,12,1980s,False
+NASA,"Vandenberg, California, USA",1982-01-05,07:45,Delta II,Pioneer Mission 16,Retired,85.0,Success,USA,1982,1,1980s,False
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1982-01-06,04:55,Molniya-M,Luna 41,Retired,139.3,Success,USSR/Russia,1982,1,1980s,False
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1982-01-21,21:10,Strela,Molniya-1988,Retired,105.9,Success,USSR/Russia,1982,1,1980s,False
+NASA,"Cape Canaveral, Florida, USA",1982-02-06,14:20,Atlas V,Apollo 19,Retired,75.6,Success,USA,1982,2,1980s,False
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1982-03-05,01:20,Strela,Salyut 37,Retired,,Partial Failure,USSR/Russia,1982,3,1980s,False
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1982-04-02,15:05,R-7 Semyorka,Sputnik 46,Retired,50.3,Success,USSR/Russia,1982,4,1980s,False
+RVSN USSR,"Kapustin Yar, Russia",1982-04-04,23:10,Proton-M,Luna 4,Retired,319.4,Success,USSR/Russia,1982,4,1980s,False
+ESA,"Guiana Space Centre, Kourou, France",1982-04-27,19:15,Soyuz-ST,Copernicus 5,Retired,35.1,Success,Europe,1982,4,1980s,False
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1982-06-02,11:35,Rokot,Salyut 23,Retired,29.6,Success,USSR/Russia,1982,6,1980s,False
+CASC,"Jiuquan Satellite Launch Center, China",1982-07-12,01:20,Long March 3A,Tianzhou 24,Retired,132.3,Success,China,1982,7,1980s,False
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1982-08-01,14:15,Soyuz-FG,Molniya-1996,Retired,52.3,Failure,USSR/Russia,1982,8,1980s,False
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1982-08-04,10:55,R-7 Semyorka,Vostok 20,Retired,181.3,Success,USSR/Russia,1982,8,1980s,False
+RVSN USSR,"Kapustin Yar, Russia",1982-08-11,11:50,Proton-M,Kosmos-1990,Retired,23.2,Success,USSR/Russia,1982,8,1980s,False
+RVSN USSR,"Kapustin Yar, Russia",1982-08-13,02:40,Soyuz-FG,Luna 1,Retired,78.7,Success,USSR/Russia,1982,8,1980s,False
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1982-08-22,20:25,Zenit-2,Molniya-1968,Retired,53.1,Prelaunch Failure,USSR/Russia,1982,8,1980s,False
+RVSN USSR,"Kapustin Yar, Russia",1982-08-26,06:55,Proton-K,Soyuz 12,Retired,118.7,Success,USSR/Russia,1982,8,1980s,False
+RVSN USSR,"Kapustin Yar, Russia",1982-09-13,20:35,Voskhod,Sputnik 29,Retired,19.4,Success,USSR/Russia,1982,9,1980s,False
+ISRO,"Satish Dhawan Space Centre, Sriharikota, India",1982-10-09,10:30,PSLV-G,RISAT 6,Retired,187.4,Success,India,1982,10,1980s,False
+RVSN USSR,"Kapustin Yar, Russia",1982-10-14,20:00,Proton-M,Molniya-1997,Retired,136.0,Success,USSR/Russia,1982,10,1980s,False
+NASA,"Cape Canaveral, Florida, USA",1982-10-19,20:55,Atlas LV-3B,STS-09,Retired,42.4,Success,USA,1982,10,1980s,False
+NASA,"Vandenberg, California, USA",1982-10-23,01:20,Delta IV Heavy,Voyager Mission 4,Retired,83.5,Success,USA,1982,10,1980s,False
+ISRO,"Satish Dhawan Space Centre, Sriharikota, India",1982-11-27,16:45,SLV-3,Cartosat 5,Retired,20.1,Failure,India,1982,11,1980s,False
+ESA,"Guiana Space Centre, Kourou, France",1983-01-08,21:15,Soyuz-ST,Sentinel 2,Retired,371.9,Success,Europe,1983,1,1980s,False
+NASA,"Cape Canaveral, Florida, USA",1983-01-24,01:55,Titan II GLV,Mercury 15,Retired,124.3,Partial Failure,USA,1983,1,1980s,False
+RVSN USSR,"Kapustin Yar, Russia",1983-01-24,16:50,N1,Sputnik 33,Retired,85.0,Success,USSR/Russia,1983,1,1980s,False
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1983-01-27,22:35,Soyuz-U,Vostok 2,Retired,70.0,Success,USSR/Russia,1983,1,1980s,False
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1983-03-02,22:00,Sputnik,Vostok 7,Retired,26.6,Success,USSR/Russia,1983,3,1980s,False
+CASC,"Jiuquan Satellite Launch Center, China",1983-04-01,08:55,Long March 2D,Tianzhou 17,Retired,31.9,Success,China,1983,4,1980s,False
+CASC,"Taiyuan Satellite Launch Center, China",1983-04-26,09:25,Long March 3B,Tianzhou 15,Retired,92.5,Success,China,1983,4,1980s,False
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1983-05-15,22:05,Soyuz-FG,Kosmos-1974,Retired,85.4,Success,USSR/Russia,1983,5,1980s,False
+NASA,"Vandenberg, California, USA",1983-05-16,14:25,Minotaur I,Pioneer Mission 17,Retired,72.9,Success,USA,1983,5,1980s,False
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1983-05-23,11:50,Tsyklon-2,Luna 18,Retired,31.9,Success,USSR/Russia,1983,5,1980s,False
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1983-06-09,07:25,Strela,Sputnik 9,Retired,87.4,Success,USSR/Russia,1983,6,1980s,False
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1983-07-26,14:55,Soyuz-FG,Soyuz 30,Retired,31.9,Success,USSR/Russia,1983,7,1980s,False
+NASA,"Vandenberg, California, USA",1983-08-02,14:05,Saturn V,Apollo 4,Retired,162.2,Success,USA,1983,8,1980s,False
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1983-10-08,08:10,Voskhod,Luna 32,Retired,102.1,Success,USSR/Russia,1983,10,1980s,False
+JAXA,"Uchinoura Space Center, Japan",1983-11-17,05:05,Epsilon,Hayabusa 11,Retired,29.7,Success,Japan,1983,11,1980s,False
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1983-11-25,12:50,Soyuz-2.1a,Molniya-1998,Retired,128.4,Success,USSR/Russia,1983,11,1980s,False
+NASA,"Vandenberg, California, USA",1984-01-03,04:15,Atlas LV-3B,STS-19,Retired,53.3,Success,USA,1984,1,1980s,False
+ISRO,"Satish Dhawan Space Centre, Sriharikota, India",1984-01-03,07:35,PSLV-G,GSLV-F02,Retired,50.9,Success,India,1984,1,1980s,False
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1984-01-03,21:00,Molniya-M,Soyuz 40,Retired,53.1,Success,USSR/Russia,1984,1,1980s,False
+JAXA,"Tanegashima Space Center, Japan",1984-01-10,00:35,H-IIB,Hayabusa 10,Retired,23.2,Success,Japan,1984,1,1980s,False
+NASA,"Kennedy Space Center, Florida, USA",1984-01-13,19:10,Atlas-Agena,Gemini 1,Retired,127.4,Success,USA,1984,1,1980s,False
+NASA,"Kennedy Space Center, Florida, USA",1984-01-19,09:25,Delta II,Mercury 2,Retired,,Success,USA,1984,1,1980s,False
+RVSN USSR,"Kapustin Yar, Russia",1984-01-26,09:20,Energia,Vostok 21,Retired,59.5,Success,USSR/Russia,1984,1,1980s,False
+JAXA,"Uchinoura Space Center, Japan",1984-02-01,19:50,H-II,H-IIA Flight 2,Retired,70.3,Success,Japan,1984,2,1980s,False
+NASA,"Cape Canaveral, Florida, USA",1984-02-07,15:15,Saturn IB,Voyager Mission 24,Retired,34.5,Success,USA,1984,2,1980s,False
+ISRO,"Satish Dhawan Space Centre, Sriharikota, India",1984-02-08,21:55,SLV-3,Chandrayaan 4,Retired,107.8,Success,India,1984,2,1980s,False
+RVSN USSR,"Kapustin Yar, Russia",1984-02-15,12:30,Soyuz-2.1a,Vostok 32,Retired,35.3,Success,USSR/Russia,1984,2,1980s,False
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1984-03-20,08:40,Energia,Luna 11,Retired,25.2,Success,USSR/Russia,1984,3,1980s,False
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1984-03-24,12:00,R-7 Semyorka,Kosmos-1989,Retired,40.3,Success,USSR/Russia,1984,3,1980s,False
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1984-03-28,14:05,Rokot,Salyut 19,Retired,,Success,USSR/Russia,1984,3,1980s,False
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1984-04-04,02:40,Tsyklon-2,Luna 43,Retired,142.1,Success,USSR/Russia,1984,4,1980s,False
+RVSN USSR,"Kapustin Yar, Russia",1984-04-14,16:50,Proton-K,Vostok 6,Retired,42.5,Success,USSR/Russia,1984,4,1980s,False
+RVSN USSR,"Kapustin Yar, Russia",1984-04-24,00:30,Voskhod,Soyuz 28,Retired,91.7,Success,USSR/Russia,1984,4,1980s,False
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1984-04-26,01:00,R-7 Semyorka,Kosmos-1986,Retired,55.3,Success,USSR/Russia,1984,4,1980s,False
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1984-05-03,23:20,N1,Kosmos-1998,Retired,82.7,Success,USSR/Russia,1984,5,1980s,False
+RVSN USSR,"Kapustin Yar, Russia",1984-05-15,20:50,Soyuz-U,Vostok 8,Retired,57.9,Success,USSR/Russia,1984,5,1980s,False
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1984-05-27,17:55,Strela,Kosmos-1979,Retired,398.7,Partial Failure,USSR/Russia,1984,5,1980s,False
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1984-06-08,05:20,N1,Soyuz 4,Retired,49.7,Success,USSR/Russia,1984,6,1980s,False
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1984-06-23,21:15,Energia,Luna 2,Retired,,Success,USSR/Russia,1984,6,1980s,False
+NASA,"Wallops Flight Facility, Virginia, USA",1984-07-11,12:40,Saturn I,Mercury 21,Retired,74.9,Success,USA,1984,7,1980s,False
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1984-07-15,03:50,Proton-M,Kosmos-1973,Retired,72.6,Success,USSR/Russia,1984,7,1980s,False
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1984-08-02,06:50,Strela,Salyut 13,Retired,58.3,Success,USSR/Russia,1984,8,1980s,False
+RVSN USSR,"Kapustin Yar, Russia",1984-09-17,00:35,R-7 Semyorka,Voskhod 23,Retired,62.0,Success,USSR/Russia,1984,9,1980s,False
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1984-09-22,14:25,Voskhod,Molniya-1989,Retired,30.5,Prelaunch Failure,USSR/Russia,1984,9,1980s,False
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1984-10-02,13:20,R-7 Semyorka,Voskhod 10,Retired,20.0,Success,USSR/Russia,1984,10,1980s,False
+NASA,"Cape Canaveral, Florida, USA",1984-10-19,10:40,Space Shuttle,STS-18,Retired,28.1,Success,USA,1984,10,1980s,False
+NASA,"Cape Canaveral, Florida, USA",1984-11-22,18:35,Saturn V,Explorer Mission 36,Retired,79.2,Success,USA,1984,11,1980s,False
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1985-01-01,12:25,Strela,Voskhod 18,Retired,48.6,Failure,USSR/Russia,1985,1,1980s,False
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1985-02-21,19:20,Tsyklon-2,Sputnik 15,Retired,198.8,Success,USSR/Russia,1985,2,1980s,False
+NASA,"Cape Canaveral, Florida, USA",1985-03-09,09:20,Atlas-Agena,STS-05,Retired,36.2,Success,USA,1985,3,1980s,False
+ISRO,"Satish Dhawan Space Centre, Sriharikota, India",1985-04-10,01:00,GSLV Mk III,Chandrayaan 5,Retired,44.4,Success,India,1985,4,1980s,False
+NASA,"Vandenberg, California, USA",1985-04-20,23:05,Atlas LV-3B,Apollo 3,Retired,61.7,Prelaunch Failure,USA,1985,4,1980s,False
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1985-08-16,00:00,Vostok-K,Vostok 19,Retired,198.0,Failure,USSR/Russia,1985,8,1980s,False
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1985-10-02,07:55,Voskhod,Kosmos-1961,Retired,71.7,Failure,USSR/Russia,1985,10,1980s,False
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1985-10-24,11:10,Proton-K,Molniya-1961,Retired,216.6,Failure,USSR/Russia,1985,10,1980s,False
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1985-10-25,10:05,Zenit-2,Voskhod 19,Retired,,Partial Failure,USSR/Russia,1985,10,1980s,False
+RVSN USSR,"Kapustin Yar, Russia",1985-10-26,08:25,Proton-K,Kosmos-1988,Retired,,Success,USSR/Russia,1985,10,1980s,False
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1985-11-06,16:20,Zenit-2,Voskhod 11,Retired,302.9,Success,USSR/Russia,1985,11,1980s,False
+NASA,"Cape Canaveral, Florida, USA",1985-12-05,10:15,Delta IV Heavy,Gemini 6,Retired,187.7,Success,USA,1985,12,1980s,False
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1985-12-12,04:20,Rokot,Soyuz 29,Retired,115.4,Success,USSR/Russia,1985,12,1980s,False
+JAXA,"Uchinoura Space Center, Japan",1986-02-21,02:10,H-IIA,Hayabusa 5,Retired,85.2,Partial Failure,Japan,1986,2,1980s,False
+RVSN USSR,"Kapustin Yar, Russia",1986-03-13,17:45,R-7 Semyorka,Kosmos-1997,Retired,20.3,Success,USSR/Russia,1986,3,1980s,False
+NASA,"Kennedy Space Center, Florida, USA",1986-03-28,03:20,Titan II GLV,Pioneer Mission 2,Retired,72.8,Success,USA,1986,3,1980s,False
+RVSN USSR,"Kapustin Yar, Russia",1986-04-05,21:05,Proton-M,Vostok 22,Retired,36.0,Success,USSR/Russia,1986,4,1980s,False
+CASC,"Taiyuan Satellite Launch Center, China",1986-04-20,09:25,Long March 7,Shenzhou 11,Retired,99.5,Success,China,1986,4,1980s,False
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1986-05-07,21:50,Proton-K,Vostok 9,Retired,124.7,Success,USSR/Russia,1986,5,1980s,False
+CASC,"Taiyuan Satellite Launch Center, China",1986-05-26,05:30,Long March 11,Long March 11 Demo 10,Retired,128.0,Success,China,1986,5,1980s,False
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1986-06-04,04:35,Sputnik,Molniya-1987,Retired,84.9,Partial Failure,USSR/Russia,1986,6,1980s,False
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1986-06-10,13:25,Tsyklon-2,Soyuz 35,Retired,93.1,Success,USSR/Russia,1986,6,1980s,False
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1986-06-16,13:15,Vostok-K,Sputnik 4,Retired,69.3,Success,USSR/Russia,1986,6,1980s,False
+ESA,"Guiana Space Centre, Kourou, France",1986-07-18,02:45,Ariane 4,Rosetta 4,Retired,58.8,Success,Europe,1986,7,1980s,False
+RVSN USSR,"Kapustin Yar, Russia",1986-08-19,04:20,N1,Voskhod 1,Retired,,Partial Failure,USSR/Russia,1986,8,1980s,False
+ISRO,"Satish Dhawan Space Centre, Sriharikota, India",1986-10-15,03:25,SLV-3,Cartosat 3,Retired,99.4,Success,India,1986,10,1980s,False
+ESA,"Guiana Space Centre, Kourou, France",1986-10-17,09:40,Ariane 5,ExoMars 1,Retired,75.4,Success,Europe,1986,10,1980s,False
+NASA,"Vandenberg, California, USA",1986-10-22,14:50,Atlas-Agena,STS-14,Retired,75.3,Success,USA,1986,10,1980s,False
+Arianespace,"Guiana Space Centre, Kourou, France",1986-11-07,10:10,Ariane 5,Helios 2,Retired,67.3,Success,Europe,1986,11,1980s,False
+CASC,"Taiyuan Satellite Launch Center, China",1986-11-18,18:55,Long March 2D,Yaogan 8610,Retired,,Success,China,1986,11,1980s,False
+JAXA,"Uchinoura Space Center, Japan",1986-11-24,06:20,H-IIB,H-IIA Flight 1,Retired,42.1,Success,Japan,1986,11,1980s,False
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1987-01-10,01:25,Rokot,Molniya-1973,Retired,91.1,Failure,USSR/Russia,1987,1,1980s,False
+JAXA,"Tanegashima Space Center, Japan",1987-02-11,16:25,H-II,Epsilon Flight 2,Retired,,Success,Japan,1987,2,1980s,False
+Arianespace,"Guiana Space Centre, Kourou, France",1987-02-26,06:55,Ariane 5,Helios 9,Retired,61.1,Success,Europe,1987,2,1980s,False
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1987-03-14,02:20,Soyuz-U,Sputnik 16,Retired,90.0,Success,USSR/Russia,1987,3,1980s,False
+NASA,"Wallops Flight Facility, Virginia, USA",1987-04-20,07:05,Minotaur I,Mercury 16,Retired,116.6,Success,USA,1987,4,1980s,False
+Arianespace,"Guiana Space Centre, Kourou, France",1987-04-21,00:10,Soyuz-ST,Eutelsat 1,Retired,71.8,Success,Europe,1987,4,1980s,False
+CASC,"Jiuquan Satellite Launch Center, China",1987-05-06,03:35,Long March 3A,Long March 3A Demo 3,Retired,,Success,China,1987,5,1980s,False
+JAXA,"Uchinoura Space Center, Japan",1987-06-04,23:15,H-II,HTV 1,Retired,64.5,Success,Japan,1987,6,1980s,False
+Arianespace,"Guiana Space Centre, Kourou, France",1987-06-23,11:50,Vega,Eutelsat 11,Retired,125.0,Success,Europe,1987,6,1980s,False
+NASA,"Vandenberg, California, USA",1987-07-08,06:25,Atlas V,Mercury 8,Retired,121.7,Success,USA,1987,7,1980s,False
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1987-08-05,13:05,Vostok-K,Voskhod 8,Retired,,Success,USSR/Russia,1987,8,1980s,False
+NASA,"Cape Canaveral, Florida, USA",1987-10-18,00:05,Redstone,Atlas Mission 13,Retired,36.6,Success,USA,1987,10,1980s,False
+CASC,"Jiuquan Satellite Launch Center, China",1987-12-13,02:05,Long March 4B,Gaofen 8705,Retired,236.8,Success,China,1987,12,1980s,False
+RVSN USSR,"Kapustin Yar, Russia",1988-01-02,12:55,Proton-K,Vostok 37,Retired,82.5,Success,USSR/Russia,1988,1,1980s,False
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1988-01-12,03:25,Strela,Soyuz 3,Retired,64.6,Failure,USSR/Russia,1988,1,1980s,False
+CASC,"Jiuquan Satellite Launch Center, China",1988-01-14,09:05,Long March 6,Chang'e 2,Retired,94.9,Success,China,1988,1,1980s,False
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1988-02-05,16:20,Soyuz-2.1a,Molniya-1964,Retired,,Success,USSR/Russia,1988,2,1980s,False
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1988-02-07,17:20,Proton-M,Salyut 34,Retired,240.4,Success,USSR/Russia,1988,2,1980s,False
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1988-03-09,01:55,Strela,Luna 20,Retired,75.2,Success,USSR/Russia,1988,3,1980s,False
+CASC,"Taiyuan Satellite Launch Center, China",1988-04-28,18:45,Long March 3A,Long March 3A Demo 19,Retired,38.8,Success,China,1988,4,1980s,False
+ESA,"Guiana Space Centre, Kourou, France",1988-05-03,05:05,Ariane 5,Copernicus 4,Retired,66.9,Success,Europe,1988,5,1980s,False
+RVSN USSR,"Kapustin Yar, Russia",1988-05-16,09:05,Soyuz-2.1a,Salyut 6,Retired,40.5,Partial Failure,USSR/Russia,1988,5,1980s,False
+Arianespace,"Guiana Space Centre, Kourou, France",1988-06-24,07:25,Ariane 2,Eutelsat 5,Retired,,Success,Europe,1988,6,1980s,False
+NASA,"Kennedy Space Center, Florida, USA",1988-07-14,00:55,Titan II GLV,Apollo 11,Retired,19.8,Partial Failure,USA,1988,7,1980s,False
+RVSN USSR,"Kapustin Yar, Russia",1988-08-04,07:30,Rokot,Voskhod 20,Retired,202.0,Success,USSR/Russia,1988,8,1980s,False
+Arianespace,"Guiana Space Centre, Kourou, France",1988-08-26,10:05,Ariane 3,Galileo 4,Retired,270.2,Partial Failure,Europe,1988,8,1980s,False
+Arianespace,"Guiana Space Centre, Kourou, France",1988-08-27,15:25,Ariane 1,ATV 8,Retired,219.5,Success,Europe,1988,8,1980s,False
+ISRO,"Satish Dhawan Space Centre, Sriharikota, India",1988-09-12,04:45,SLV-3,PSLV-C06,Retired,,Success,India,1988,9,1980s,False
+Arianespace,"Guiana Space Centre, Kourou, France",1988-09-21,13:50,Ariane 2,ATV 3,Retired,28.4,Success,Europe,1988,9,1980s,False
+CASC,"Xichang Satellite Launch Center, China",1988-10-12,14:25,Long March 3A,Long March 3A Demo 5,Retired,,Success,China,1988,10,1980s,False
+ESA,"Guiana Space Centre, Kourou, France",1988-10-23,16:35,Ariane 4,Copernicus 1,Retired,54.8,Success,Europe,1988,10,1980s,False
+Arianespace,"Guiana Space Centre, Kourou, France",1988-11-27,23:20,Ariane 4,ATV 7,Retired,49.3,Success,Europe,1988,11,1980s,False
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1989-01-17,09:25,Voskhod,Salyut 39,Retired,118.0,Success,USSR/Russia,1989,1,1980s,False
+RVSN USSR,"Kapustin Yar, Russia",1989-01-28,10:15,Soyuz-2.1a,Kosmos-1970,Retired,58.5,Success,USSR/Russia,1989,1,1980s,False
+NASA,"Wallops Flight Facility, Virginia, USA",1989-02-19,17:15,Atlas LV-3B,Apollo 9,Retired,159.0,Success,USA,1989,2,1980s,False
+CASC,"Taiyuan Satellite Launch Center, China",1989-05-06,20:25,Long March 2C,Chang'e 15,Retired,90.3,Success,China,1989,5,1980s,False
+Arianespace,"Guiana Space Centre, Kourou, France",1989-06-03,23:45,Ariane 2,VA011,Retired,63.1,Success,Europe,1989,6,1980s,False
+CASC,"Jiuquan Satellite Launch Center, China",1989-07-03,21:00,Long March 4B,Yaogan 8901,Retired,53.9,Success,China,1989,7,1980s,False
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1989-07-18,07:35,Tsyklon-2,Sputnik 23,Retired,83.0,Success,USSR/Russia,1989,7,1980s,False
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1989-08-03,22:15,Soyuz-FG,Luna 17,Retired,,Success,USSR/Russia,1989,8,1980s,False
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1989-09-03,01:10,Molniya-M,Soyuz 14,Retired,62.5,Success,USSR/Russia,1989,9,1980s,False
+RVSN USSR,"Kapustin Yar, Russia",1989-10-03,14:00,Molniya-M,Sputnik 8,Retired,45.6,Success,USSR/Russia,1989,10,1980s,False
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1989-10-05,09:15,Molniya-M,Vostok 29,Retired,90.7,Success,USSR/Russia,1989,10,1980s,False
+Arianespace,"Guiana Space Centre, Kourou, France",1989-10-08,01:45,Ariane 2,ATV 14,Retired,102.0,Success,Europe,1989,10,1980s,False
+RVSN USSR,"Kapustin Yar, Russia",1989-11-08,04:55,Vostok-K,Kosmos-1975,Retired,31.9,Success,USSR/Russia,1989,11,1980s,False
+CASC,"Jiuquan Satellite Launch Center, China",1989-11-16,00:40,Long March 2F,Tianzhou 11,Retired,162.5,Success,China,1989,11,1980s,False
+NASA,"Wallops Flight Facility, Virginia, USA",1989-12-18,13:10,Atlas LV-3B,STS-17,Retired,42.1,Prelaunch Failure,USA,1989,12,1980s,False
+RVSN USSR,"Kapustin Yar, Russia",1990-02-17,17:45,Vostok-K,Voskhod 7,Retired,89.8,Success,USSR/Russia,1990,2,1990s,False
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1990-04-09,04:25,Molniya-M,Luna 22,Retired,33.4,Success,USSR/Russia,1990,4,1990s,False
+Arianespace,"Guiana Space Centre, Kourou, France",1990-05-12,11:05,Ariane 4,VA007,Retired,38.2,Success,Europe,1990,5,1990s,False
+CASC,"Xichang Satellite Launch Center, China",1990-06-02,11:45,Long March 2F,Long March 2F Demo 18,Retired,47.5,Success,China,1990,6,1990s,False
+Arianespace,"Guiana Space Centre, Kourou, France",1990-06-19,19:05,Ariane 3,Galileo 1,Retired,76.5,Success,Europe,1990,6,1990s,False
+NASA,"Wallops Flight Facility, Virginia, USA",1990-06-23,15:00,Titan II GLV,Apollo 2,Retired,53.2,Success,USA,1990,6,1990s,False
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1990-07-08,23:25,Sputnik,Salyut 25,Retired,91.4,Success,USSR/Russia,1990,7,1990s,False
+CASC,"Xichang Satellite Launch Center, China",1990-07-20,06:20,Long March 1,Yaogan 9018,Retired,75.6,Success,China,1990,7,1990s,False
+Arianespace,"Guiana Space Centre, Kourou, France",1990-07-22,12:55,Vega,Galileo 6,Retired,29.6,Success,Europe,1990,7,1990s,False
+NASA,"Wallops Flight Facility, Virginia, USA",1990-09-03,06:10,Delta II,Gemini 10,Retired,,Success,USA,1990,9,1990s,False
+CASC,"Taiyuan Satellite Launch Center, China",1990-09-03,20:15,Long March 7,Shenzhou 1,Retired,118.7,Success,China,1990,9,1990s,False
+ISRO,"Satish Dhawan Space Centre, Sriharikota, India",1990-09-08,01:05,PSLV-XL,Cartosat 8,Retired,,Success,India,1990,9,1990s,False
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1990-09-21,01:00,Proton-M,Soyuz 8,Retired,,Success,USSR/Russia,1990,9,1990s,False
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1990-10-07,19:35,Soyuz-FG,Sputnik 14,Retired,46.1,Success,USSR/Russia,1990,10,1990s,False
+Arianespace,"Guiana Space Centre, Kourou, France",1990-10-18,01:10,Ariane 4,Intelsat 5,Retired,39.6,Success,Europe,1990,10,1990s,False
+RVSN USSR,"Kapustin Yar, Russia",1990-12-06,20:05,R-7 Semyorka,Salyut 20,Retired,128.6,Success,USSR/Russia,1990,12,1990s,False
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1990-12-25,14:10,Soyuz-2.1a,Voskhod 16,Retired,25.1,Success,USSR/Russia,1990,12,1990s,False
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1991-01-10,04:05,Voskhod,Soyuz 39,Retired,170.9,Failure,USSR/Russia,1991,1,1990s,False
+NASA,"Kennedy Space Center, Florida, USA",1991-01-11,07:45,Saturn I,Atlas Mission 14,Retired,34.6,Success,USA,1991,1,1990s,False
+Arianespace,"Guiana Space Centre, Kourou, France",1991-01-21,03:10,Soyuz-ST,ATV 13,Retired,29.9,Success,Europe,1991,1,1990s,False
+RVSN USSR,"Kapustin Yar, Russia",1991-04-02,06:45,Rokot,Kosmos-1965,Retired,,Success,USSR/Russia,1991,4,1990s,False
+Arianespace,"Guiana Space Centre, Kourou, France",1991-04-15,05:35,Ariane 5,Helios 1,Retired,36.1,Success,Europe,1991,4,1990s,False
+Arianespace,"Guiana Space Centre, Kourou, France",1991-06-13,09:20,Ariane 2,Galileo 12,Retired,49.0,Failure,Europe,1991,6,1990s,False
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1991-06-27,04:40,Zenit-2,Soyuz 25,Retired,60.3,Success,USSR/Russia,1991,6,1990s,False
+RVSN USSR,"Kapustin Yar, Russia",1991-06-28,13:45,Rokot,Molniya-1986,Retired,96.2,Success,USSR/Russia,1991,6,1990s,False
+RVSN USSR,"Plesetsk Cosmodrome, Russia",1991-07-24,09:00,R-7 Semyorka,Luna 42,Retired,125.1,Success,USSR/Russia,1991,7,1990s,False
+NASA,"Kennedy Space Center, Florida, USA",1991-09-18,14:45,Saturn V,Explorer Mission 39,Retired,135.2,Success,USA,1991,9,1990s,False
+ESA,"Guiana Space Centre, Kourou, France",1991-10-17,01:45,Soyuz-ST,BepiColombo 5,Retired,,Success,Europe,1991,10,1990s,False
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1991-11-13,09:00,Sputnik,Vostok 23,Retired,106.5,Success,USSR/Russia,1991,11,1990s,False
+CASC,"Jiuquan Satellite Launch Center, China",1991-12-06,10:50,Long March 3A,Gaofen 9103,Retired,95.0,Success,China,1991,12,1990s,False
+JAXA,"Tanegashima Space Center, Japan",1991-12-14,06:40,H-II,Epsilon Flight 5,Retired,30.0,Success,Japan,1991,12,1990s,False
+Arianespace,"Guiana Space Centre, Kourou, France",1992-01-20,06:20,Ariane 4,VA001,Retired,,Success,Europe,1992,1,1990s,False
+NASA,"Vandenberg, California, USA",1992-01-21,03:50,Redstone,Apollo 7,Retired,,Success,USA,1992,1,1990s,False
+Roscosmos,"Baikonur Cosmodrome, Kazakhstan",1992-02-13,18:35,Soyuz-ST-A,Kosmos 3,Retired,87.9,Success,USSR/Russia,1992,2,1990s,False
+Arianespace,"Guiana Space Centre, Kourou, France",1992-03-02,16:30,Ariane 4,Intelsat 6,Retired,,Failure,Europe,1992,3,1990s,False
+CASC,"Taiyuan Satellite Launch Center, China",1992-03-09,07:45,Long March 1,Long March 1 Demo 13,Retired,20.8,Success,China,1992,3,1990s,False
+Roscosmos,"Plesetsk Cosmodrome, Russia",1992-03-25,22:20,Proton-M,GLONASS 13,Retired,57.1,Success,USSR/Russia,1992,3,1990s,False
+NASA,"Cape Canaveral, Florida, USA",1992-04-01,10:00,Delta II,Mercury 19,Retired,99.8,Success,USA,1992,4,1990s,False
+Arianespace,"Guiana Space Centre, Kourou, France",1992-05-20,04:25,Ariane 5,VA002,Retired,73.6,Success,Europe,1992,5,1990s,False
+Arianespace,"Guiana Space Centre, Kourou, France",1992-05-23,00:45,Ariane 3,Intelsat 7,Retired,10.6,Success,Europe,1992,5,1990s,False
+NASA,"Wallops Flight Facility, Virginia, USA",1992-06-20,05:10,Minotaur I,Atlas Mission 4,Retired,,Success,USA,1992,6,1990s,False
+CASC,"Taiyuan Satellite Launch Center, China",1992-06-21,10:20,Long March 6,Tianzhou 22,Retired,177.4,Success,China,1992,6,1990s,False
+CASC,"Xichang Satellite Launch Center, China",1992-08-19,23:25,Long March 7,Tianzhou 16,Retired,51.7,Success,China,1992,8,1990s,False
+CASC,"Taiyuan Satellite Launch Center, China",1992-09-05,18:30,Long March 6,Gaofen 9211,Retired,,Success,China,1992,9,1990s,False
+CASC,"Xichang Satellite Launch Center, China",1992-10-10,08:00,Long March 2D,Gaofen 9204,Retired,143.3,Success,China,1992,10,1990s,False
+Arianespace,"Guiana Space Centre, Kourou, France",1992-10-25,16:00,Ariane 3,ATV 12,Retired,109.7,Success,Europe,1992,10,1990s,False
+Arianespace,"Guiana Space Centre, Kourou, France",1992-11-02,03:05,Ariane 5,Intelsat 9,Retired,173.0,Success,Europe,1992,11,1990s,False
+NASA,"Wallops Flight Facility, Virginia, USA",1992-11-11,16:45,Titan II GLV,Explorer Mission 16,Retired,28.1,Success,USA,1992,11,1990s,False
+Arianespace,"Guiana Space Centre, Kourou, France",1992-12-07,09:15,Ariane 4,Eutelsat 4,Retired,68.2,Failure,Europe,1992,12,1990s,False
+NASA,"Vandenberg, California, USA",1992-12-21,17:25,Redstone,Explorer Mission 28,Retired,104.0,Success,USA,1992,12,1990s,False
+Arianespace,"Guiana Space Centre, Kourou, France",1993-01-21,06:15,Vega,Galileo 8,Retired,11.5,Success,Europe,1993,1,1990s,False
+CASC,"Jiuquan Satellite Launch Center, China",1993-02-21,05:00,Long March 3B,Tianzhou 19,Retired,,Success,China,1993,2,1990s,False
+NASA,"Kennedy Space Center, Florida, USA",1993-05-04,00:50,Saturn IB,Pioneer Mission 14,Retired,98.1,Success,USA,1993,5,1990s,False
+Arianespace,"Guiana Space Centre, Kourou, France",1993-06-17,14:35,Ariane 1,ATV 6,Retired,,Success,Europe,1993,6,1990s,False
+NASA,"Wallops Flight Facility, Virginia, USA",1993-06-25,07:40,Atlas LV-3B,Atlas Mission 2,Retired,53.7,Success,USA,1993,6,1990s,False
+Arianespace,"Guiana Space Centre, Kourou, France",1993-06-26,23:25,Ariane 2,Intelsat 11,Retired,50.4,Success,Europe,1993,6,1990s,False
+ISRO,"Satish Dhawan Space Centre, Sriharikota, India",1993-11-08,15:30,ASLV,Chandrayaan 7,Retired,36.7,Success,India,1993,11,1990s,False
+Arianespace,"Guiana Space Centre, Kourou, France",1993-12-17,11:55,Ariane 2,Helios 11,Retired,90.4,Success,Europe,1993,12,1990s,False
+Arianespace,"Guiana Space Centre, Kourou, France",1994-02-02,08:40,Soyuz-ST,VA003,Retired,53.4,Success,Europe,1994,2,1990s,False
+NASA,"Cape Canaveral, Florida, USA",1994-02-24,14:50,Atlas V,STS-12,Retired,55.3,Prelaunch Failure,USA,1994,2,1990s,False
+Roscosmos,"Plesetsk Cosmodrome, Russia",1994-04-01,04:15,Dnepr,Fregat 2,Retired,114.5,Failure,USSR/Russia,1994,4,1990s,False
+Arianespace,"Guiana Space Centre, Kourou, France",1994-04-05,08:35,Ariane 1,VA012,Retired,33.9,Success,Europe,1994,4,1990s,False
+Roscosmos,"Baikonur Cosmodrome, Kazakhstan",1994-05-17,12:05,Proton-M,GLONASS 9,Retired,65.3,Success,USSR/Russia,1994,5,1990s,False
+Others,"Alcantara Launch Center, Brazil",1994-06-06,19:05,Zenit-3SL,Electron Flight 2,Retired,106.2,Success,Brazil,1994,6,1990s,False
+Arianespace,"Guiana Space Centre, Kourou, France",1994-06-15,07:25,Ariane 5,VA010,Retired,32.8,Success,Europe,1994,6,1990s,False
+Roscosmos,"Plesetsk Cosmodrome, Russia",1994-08-25,05:45,Proton-M,GLONASS 1,Retired,,Success,USSR/Russia,1994,8,1990s,False
+NASA,"Kennedy Space Center, Florida, USA",1994-10-03,21:30,Atlas V,Pioneer Mission 23,Retired,58.3,Success,USA,1994,10,1990s,False
+NASA,"Kennedy Space Center, Florida, USA",1994-10-08,15:05,Minotaur I,Atlas Mission 5,Retired,195.0,Failure,USA,1994,10,1990s,False
+CASC,"Taiyuan Satellite Launch Center, China",1994-11-17,23:15,Long March 2F,Yaogan 9403,Retired,112.3,Success,China,1994,11,1990s,False
+JAXA,"Tanegashima Space Center, Japan",1994-12-05,07:15,Epsilon,H-IIA Flight 6,Retired,49.9,Failure,Japan,1994,12,1990s,False
+ESA,"Guiana Space Centre, Kourou, France",1994-12-18,14:45,Ariane 4,ExoMars 2,Retired,,Success,Europe,1994,12,1990s,False
+NASA,"Wallops Flight Facility, Virginia, USA",1995-05-02,17:20,Atlas LV-3B,Voyager Mission 14,Retired,122.4,Success,USA,1995,5,1990s,False
+Roscosmos,"Baikonur Cosmodrome, Kazakhstan",1995-07-18,00:50,Dnepr,Angara Test 2,Retired,173.0,Success,USSR/Russia,1995,7,1990s,False
+CASC,"Jiuquan Satellite Launch Center, China",1995-07-20,13:20,Long March 6,Yaogan 9506,Retired,76.0,Success,China,1995,7,1990s,False
+Arianespace,"Guiana Space Centre, Kourou, France",1995-08-08,17:15,Ariane 1,Intelsat 13,Retired,218.4,Success,Europe,1995,8,1990s,False
+CASC,"Xichang Satellite Launch Center, China",1995-08-19,11:15,Long March 3A,Chang'e 6,Retired,,Success,China,1995,8,1990s,False
+Arianespace,"Guiana Space Centre, Kourou, France",1995-08-25,23:35,Soyuz-ST,ATV 4,Retired,51.8,Prelaunch Failure,Europe,1995,8,1990s,False
+NASA,"Kennedy Space Center, Florida, USA",1995-09-12,08:20,Delta II,Voyager Mission 8,Retired,102.9,Success,USA,1995,9,1990s,False
+NASA,"Kennedy Space Center, Florida, USA",1995-09-14,15:20,Titan II GLV,Explorer Mission 21,Retired,467.3,Success,USA,1995,9,1990s,False
+NASA,"Wallops Flight Facility, Virginia, USA",1995-12-02,10:15,Atlas V,Apollo 21,Retired,50.9,Partial Failure,USA,1995,12,1990s,False
+NASA,"Kennedy Space Center, Florida, USA",1996-01-07,00:00,Delta IV Heavy,STS-20,Retired,65.2,Success,USA,1996,1,1990s,False
+NASA,"Vandenberg, California, USA",1996-03-20,13:55,Delta IV Heavy,Explorer Mission 8,Retired,29.7,Failure,USA,1996,3,1990s,False
+NASA,"Kennedy Space Center, Florida, USA",1996-04-13,03:50,Saturn IB,Apollo 17,Retired,138.8,Success,USA,1996,4,1990s,False
+NASA,"Cape Canaveral, Florida, USA",1996-06-19,12:50,Space Shuttle,Explorer Mission 25,Retired,75.3,Success,USA,1996,6,1990s,False
+NASA,"Vandenberg, California, USA",1996-07-07,00:10,Minotaur I,Voyager Mission 16,Retired,123.8,Success,USA,1996,7,1990s,False
+Arianespace,"Guiana Space Centre, Kourou, France",1996-07-25,14:05,Ariane 3,Intelsat 1,Retired,93.2,Success,Europe,1996,7,1990s,False
+CASC,"Jiuquan Satellite Launch Center, China",1996-08-13,14:45,Long March 7,Long March 7 Demo 15,Retired,,Success,China,1996,8,1990s,False
+Roscosmos,"Baikonur Cosmodrome, Kazakhstan",1996-10-24,17:40,Dnepr,Fregat 3,Retired,172.9,Success,USSR/Russia,1996,10,1990s,False
+NASA,"Kennedy Space Center, Florida, USA",1996-12-01,06:25,Titan II GLV,STS-02,Retired,137.0,Success,USA,1996,12,1990s,False
+Others,"Alcantara Launch Center, Brazil",1997-01-24,16:20,Electron,VLS 2,Retired,,Success,Brazil,1997,1,1990s,False
+NASA,"Wallops Flight Facility, Virginia, USA",1997-02-22,05:50,Atlas-Agena,Explorer Mission 34,Retired,54.7,Success,USA,1997,2,1990s,False
+NASA,"Vandenberg, California, USA",1997-02-23,04:50,Atlas-Agena,Atlas Mission 10,Retired,69.8,Partial Failure,USA,1997,2,1990s,False
+Arianespace,"Guiana Space Centre, Kourou, France",1997-04-18,07:40,Ariane 5,ATV 10,Retired,135.5,Success,Europe,1997,4,1990s,False
+Arianespace,"Guiana Space Centre, Kourou, France",1997-04-24,12:10,Ariane 3,Intelsat 12,Retired,100.0,Success,Europe,1997,4,1990s,False
+Arianespace,"Guiana Space Centre, Kourou, France",1997-05-11,20:55,Ariane 1,VA008,Retired,54.1,Partial Failure,Europe,1997,5,1990s,False
+CASC,"Jiuquan Satellite Launch Center, China",1997-05-12,08:35,Long March 11,Chang'e 18,Retired,487.1,Success,China,1997,5,1990s,False
+CASC,"Taiyuan Satellite Launch Center, China",1997-07-04,23:15,Long March 2C,Long March 2C Demo 2,Retired,,Success,China,1997,7,1990s,False
+ISRO,"Satish Dhawan Space Centre, Sriharikota, India",1997-07-07,11:25,PSLV-CA,Chandrayaan 8,Retired,92.8,Success,India,1997,7,1990s,False
+ISRO,"Satish Dhawan Space Centre, Sriharikota, India",1997-07-25,01:05,SLV-3,Mars Orbiter Mission,Retired,141.5,Success,India,1997,7,1990s,False
+Others,"Sea Launch Odyssey, Sea Launch",1997-08-10,13:35,VLS-1,VLS 3,Retired,45.3,Success,International,1997,8,1990s,False
+Roscosmos,"Baikonur Cosmodrome, Kazakhstan",1997-08-14,15:15,Soyuz-ST-A,GLONASS 10,Retired,63.4,Success,USSR/Russia,1997,8,1990s,False
+Roscosmos,"Baikonur Cosmodrome, Kazakhstan",1997-08-24,01:35,Dnepr,Soyuz MS-02,Retired,10.0,Success,USSR/Russia,1997,8,1990s,False
+CASC,"Jiuquan Satellite Launch Center, China",1997-09-09,11:05,Long March 2D,Long March 2D Demo 12,Retired,52.0,Success,China,1997,9,1990s,False
+JAXA,"Uchinoura Space Center, Japan",1997-10-04,03:55,H-II,Hayabusa 7,Retired,17.4,Success,Japan,1997,10,1990s,False
+NASA,"Cape Canaveral, Florida, USA",1997-10-04,23:25,Minotaur I,Atlas Mission 16,Retired,29.4,Success,USA,1997,10,1990s,False
+NASA,"Cape Canaveral, Florida, USA",1997-10-28,20:05,Atlas-Agena,Mercury 12,Retired,,Success,USA,1997,10,1990s,False
+NASA,"Wallops Flight Facility, Virginia, USA",1997-11-03,13:30,Space Shuttle,Voyager Mission 18,Retired,55.7,Success,USA,1997,11,1990s,False
+NASA,"Wallops Flight Facility, Virginia, USA",1997-11-13,05:00,Saturn I,Pioneer Mission 21,Retired,129.6,Success,USA,1997,11,1990s,False
+NASA,"Kennedy Space Center, Florida, USA",1997-11-21,09:20,Atlas V,STS-13,Retired,170.1,Success,USA,1997,11,1990s,False
+ESA,"Guiana Space Centre, Kourou, France",1997-11-25,17:20,Vega,Rosetta 3,Retired,27.4,Success,Europe,1997,11,1990s,False
+Arianespace,"Guiana Space Centre, Kourou, France",1997-12-28,23:20,Ariane 2,Galileo 11,Retired,77.6,Success,Europe,1997,12,1990s,False
+CASC,"Taiyuan Satellite Launch Center, China",1998-01-11,06:40,Long March 7,Shenzhou 12,Retired,90.0,Success,China,1998,1,1990s,False
+Roscosmos,"Plesetsk Cosmodrome, Russia",1998-03-22,04:05,Proton-M,Soyuz MS-05,Retired,51.7,Success,USSR/Russia,1998,3,1990s,False
+Arianespace,"Guiana Space Centre, Kourou, France",1998-06-07,14:00,Ariane 3,Eutelsat 6,Retired,,Partial Failure,Europe,1998,6,1990s,False
+CASC,"Xichang Satellite Launch Center, China",1998-10-27,00:30,Long March 1,Long March 1 Demo 11,Retired,66.2,Success,China,1998,10,1990s,False
+NASA,"Kennedy Space Center, Florida, USA",1999-02-02,18:35,Atlas LV-3B,Pioneer Mission 9,Retired,,Failure,USA,1999,2,1990s,False
+NASA,"Wallops Flight Facility, Virginia, USA",1999-02-03,15:45,Redstone,Voyager Mission 19,Retired,112.4,Success,USA,1999,2,1990s,False
+JAXA,"Uchinoura Space Center, Japan",1999-08-14,12:55,Epsilon,H-IIA Flight 3,Retired,32.0,Success,Japan,1999,8,1990s,False
+Roscosmos,"Baikonur Cosmodrome, Kazakhstan",1999-09-11,23:50,Dnepr,GLONASS 12,Retired,54.5,Success,USSR/Russia,1999,9,1990s,False
+JAXA,"Uchinoura Space Center, Japan",1999-12-20,18:30,H-IIB,Akatsuki 3,Retired,129.3,Success,Japan,1999,12,1990s,False
+NASA,"Cape Canaveral, Florida, USA",2000-01-08,09:15,Saturn IB,Gemini 15,Retired,119.0,Success,USA,2000,1,2000s,False
+ISRO,"Satish Dhawan Space Centre, Sriharikota, India",2000-02-04,04:20,GSLV Mk I,Mars Orbiter 3,Retired,62.3,Success,India,2000,2,2000s,False
+Arianespace,"Guiana Space Centre, Kourou, France",2000-03-18,21:10,Ariane 3,Intelsat 3,Retired,28.6,Success,Europe,2000,3,2000s,False
+JAXA,"Uchinoura Space Center, Japan",2000-03-24,09:15,H-IIB,Hayabusa 2,Retired,55.1,Success,Japan,2000,3,2000s,False
+NASA,"Wallops Flight Facility, Virginia, USA",2000-04-09,11:45,Saturn I,Explorer Mission 14,Retired,119.7,Success,USA,2000,4,2000s,False
+ISRO,"Satish Dhawan Space Centre, Sriharikota, India",2000-04-27,20:25,PSLV-G,GSLV-F03,Retired,122.9,Success,India,2000,4,2000s,False
+NASA,"Kennedy Space Center, Florida, USA",2000-05-08,15:55,Minotaur I,Explorer Mission 11,Retired,48.2,Partial Failure,USA,2000,5,2000s,False
+JAXA,"Uchinoura Space Center, Japan",2000-07-10,22:30,Lambda 4S,Hayabusa 4,Retired,193.3,Success,Japan,2000,7,2000s,False
+Arianespace,"Guiana Space Centre, Kourou, France",2000-09-14,23:25,Ariane 5,ATV 9,Retired,75.6,Partial Failure,Europe,2000,9,2000s,False
+ISRO,"Satish Dhawan Space Centre, Sriharikota, India",2000-11-03,14:25,SLV-3,RISAT 11,Retired,44.6,Success,India,2000,11,2000s,False
+NASA,"Wallops Flight Facility, Virginia, USA",2000-11-24,09:40,Space Shuttle,Explorer Mission 33,Retired,45.6,Partial Failure,USA,2000,11,2000s,False
+CASC,"Taiyuan Satellite Launch Center, China",2001-01-01,00:00,Long March 3B,Tianzhou 5,Active,95.2,Success,China,2001,1,2000s,False
+NASA,"Kennedy Space Center, Florida, USA",2001-02-08,07:10,Atlas LV-3B,Explorer Mission 3,Active,74.4,Success,USA,2001,2,2000s,False
+JAXA,"Uchinoura Space Center, Japan",2001-02-18,05:10,H-IIA,Hayabusa 1,Active,,Success,Japan,2001,2,2000s,False
+NASA,"Vandenberg, California, USA",2001-02-23,02:55,Atlas V,Pioneer Mission 1,Retired,144.5,Success,USA,2001,2,2000s,False
+Arianespace,"Guiana Space Centre, Kourou, France",2001-03-13,13:20,Ariane 5,ATV 11,Active,,Success,Europe,2001,3,2000s,False
+ISRO,"Satish Dhawan Space Centre, Sriharikota, India",2001-06-03,22:00,PSLV-G,PSLV-C05,Active,76.7,Success,India,2001,6,2000s,False
+CASC,"Xichang Satellite Launch Center, China",2001-06-12,03:00,Long March 11,Yaogan 104,Active,80.6,Success,China,2001,6,2000s,False
+NASA,"Vandenberg, California, USA",2001-06-18,13:00,Atlas LV-3B,Pioneer Mission 20,Active,23.7,Success,USA,2001,6,2000s,False
+Others,"Launch Complex 1, Mahia, New Zealand",2001-08-24,23:55,Zenit-3SL,VLS 4,Active,20.3,Success,USA,2001,8,2000s,False
+CASC,"Xichang Satellite Launch Center, China",2001-09-23,12:35,Long March 7,Yaogan 107,Active,19.8,Success,China,2001,9,2000s,False
+CASC,"Taiyuan Satellite Launch Center, China",2002-01-14,06:45,Long March 1,Yaogan 219,Active,133.8,Success,China,2002,1,2000s,False
+Arianespace,"Guiana Space Centre, Kourou, France",2002-02-13,19:55,Ariane 3,VA013,Active,132.6,Success,Europe,2002,2,2000s,False
+NASA,"Cape Canaveral, Florida, USA",2002-02-19,06:05,Saturn IB,Mercury 24,Active,123.4,Success,USA,2002,2,2000s,False
+Arianespace,"Guiana Space Centre, Kourou, France",2002-04-25,10:05,Ariane 1,Eutelsat 7,Active,,Success,Europe,2002,4,2000s,False
+CASC,"Xichang Satellite Launch Center, China",2002-05-19,07:10,Long March 3A,Long March 3A Demo 14,Active,55.6,Success,China,2002,5,2000s,False
+ESA,"Guiana Space Centre, Kourou, France",2002-06-09,23:15,Soyuz-ST,BepiColombo 3,Active,72.1,Success,Europe,2002,6,2000s,False
+ISRO,"Satish Dhawan Space Centre, Sriharikota, India",2002-07-08,22:20,ASLV,RISAT 7,Active,29.8,Success,India,2002,7,2000s,False
+ISRO,"Satish Dhawan Space Centre, Sriharikota, India",2002-08-03,11:20,GSLV Mk II,RISAT 9,Active,,Failure,India,2002,8,2000s,False
+NASA,"Kennedy Space Center, Florida, USA",2002-08-18,11:35,Space Shuttle,Gemini 9,Active,189.7,Success,USA,2002,8,2000s,False
+NASA,"Kennedy Space Center, Florida, USA",2002-10-22,22:10,Atlas-Agena,Explorer Mission 18,Active,17.2,Success,USA,2002,10,2000s,False
+JAXA,"Uchinoura Space Center, Japan",2002-10-24,03:20,H-II,IGS 1,Active,247.4,Success,Japan,2002,10,2000s,False
+NASA,"Wallops Flight Facility, Virginia, USA",2002-11-05,04:45,Titan II GLV,Explorer Mission 7,Active,18.9,Success,USA,2002,11,2000s,False
+ISRO,"Satish Dhawan Space Centre, Sriharikota, India",2002-11-12,19:00,PSLV-CA,RISAT 5,Retired,64.3,Success,India,2002,11,2000s,False
+Arianespace,"Guiana Space Centre, Kourou, France",2002-12-24,12:35,Ariane 3,Helios 8,Active,119.7,Success,Europe,2002,12,2000s,False
+CASC,"Jiuquan Satellite Launch Center, China",2003-01-12,11:30,Long March 11,Chang'e 8,Active,67.2,Success,China,2003,1,2000s,False
+CASC,"Jiuquan Satellite Launch Center, China",2003-02-02,05:00,Long March 4B,Tianzhou 1,Active,23.5,Success,China,2003,2,2000s,False
+Roscosmos,"Baikonur Cosmodrome, Kazakhstan",2003-04-02,23:05,Angara A5,GLONASS 7,Active,18.4,Success,USSR/Russia,2003,4,2000s,False
+CASC,"Xichang Satellite Launch Center, China",2003-04-04,02:10,Long March 4B,Shenzhou 4,Active,92.4,Success,China,2003,4,2000s,False
+Arianespace,"Guiana Space Centre, Kourou, France",2003-04-08,15:10,Vega,Galileo 10,Active,21.3,Success,Europe,2003,4,2000s,False
+CASC,"Jiuquan Satellite Launch Center, China",2003-04-21,04:35,Long March 2F,Gaofen 302,Active,392.4,Success,China,2003,4,2000s,False
+Others,"Launch Complex 1, Mahia, New Zealand",2003-04-25,08:00,Electron,Commercial Demo 2,Active,63.9,Partial Failure,USA,2003,4,2000s,False
+ISRO,"Satish Dhawan Space Centre, Sriharikota, India",2003-05-28,00:40,PSLV-G,Cartosat 6,Active,45.9,Success,India,2003,5,2000s,False
+CASC,"Jiuquan Satellite Launch Center, China",2003-06-19,05:35,Long March 3B,Long March 3B Demo 16,Active,21.3,Success,China,2003,6,2000s,False
+ISRO,"Satish Dhawan Space Centre, Sriharikota, India",2003-06-28,01:30,GSLV Mk III,Chandrayaan 6,Active,49.4,Success,India,2003,6,2000s,False
+ESA,"Guiana Space Centre, Kourou, France",2003-07-28,23:45,Vega,Cluster 2,Active,,Success,Europe,2003,7,2000s,False
+CASC,"Taiyuan Satellite Launch Center, China",2003-08-24,04:15,Long March 2F,Chang'e 4,Active,35.9,Success,China,2003,8,2000s,False
+Roscosmos,"Plesetsk Cosmodrome, Russia",2003-10-07,12:25,Soyuz-ST-A,GLONASS 2,Active,,Success,USSR/Russia,2003,10,2000s,False
+Roscosmos,"Baikonur Cosmodrome, Kazakhstan",2003-10-07,14:10,Soyuz-2.1b,Progress M-03,Active,30.4,Success,USSR/Russia,2003,10,2000s,False
+ISRO,"Satish Dhawan Space Centre, Sriharikota, India",2004-01-02,14:35,ASLV,RISAT 12,Active,124.4,Success,India,2004,1,2000s,False
+ESA,"Guiana Space Centre, Kourou, France",2004-02-10,03:55,Ariane 5,Copernicus 6,Active,43.3,Success,Europe,2004,2,2000s,False
+Roscosmos,"Baikonur Cosmodrome, Kazakhstan",2004-04-01,03:45,Soyuz-ST-A,Soyuz MS-03,Active,174.1,Success,USSR/Russia,2004,4,2000s,False
+CASC,"Jiuquan Satellite Launch Center, China",2004-06-02,13:55,Long March 2F,Gaofen 414,Active,19.7,Success,China,2004,6,2000s,False
+CASC,"Jiuquan Satellite Launch Center, China",2004-06-08,23:15,Long March 5,Tianzhou 9,Active,,Success,China,2004,6,2000s,False
+ESA,"Guiana Space Centre, Kourou, France",2004-08-02,06:15,Soyuz-ST,Rosetta 1,Active,306.9,Success,Europe,2004,8,2000s,False
+ESA,"Guiana Space Centre, Kourou, France",2004-09-22,08:40,Soyuz-ST,BepiColombo 2,Retired,66.1,Success,Europe,2004,9,2000s,False
+Roscosmos,"Plesetsk Cosmodrome, Russia",2004-10-10,15:30,Soyuz-2.1b,Soyuz MS-04,Active,49.5,Success,USSR/Russia,2004,10,2000s,False
+CASC,"Xichang Satellite Launch Center, China",2004-10-19,12:10,Long March 7,Tianzhou 2,Active,40.1,Success,China,2004,10,2000s,False
+JAXA,"Tanegashima Space Center, Japan",2004-10-22,03:45,H-IIB,HTV 2,Active,,Success,Japan,2004,10,2000s,False
+CASC,"Taiyuan Satellite Launch Center, China",2004-11-17,11:20,Long March 4B,Tianzhou 13,Active,91.1,Success,China,2004,11,2000s,False
+Arianespace,"Guiana Space Centre, Kourou, France",2004-12-16,02:25,Ariane 3,Galileo 5,Active,,Success,Europe,2004,12,2000s,False
+ESA,"Guiana Space Centre, Kourou, France",2005-01-08,14:55,Vega,Copernicus 3,Active,228.3,Prelaunch Failure,Europe,2005,1,2000s,False
+CASC,"Xichang Satellite Launch Center, China",2005-01-23,01:55,Long March 2C,Chang'e 1,Active,56.4,Success,China,2005,1,2000s,False
+CASC,"Xichang Satellite Launch Center, China",2005-02-05,05:10,Long March 11,Tianzhou 12,Active,123.1,Success,China,2005,2,2000s,False
+Roscosmos,"Baikonur Cosmodrome, Kazakhstan",2005-02-10,10:30,Soyuz-2.1b,Kosmos 4,Active,205.7,Success,USSR/Russia,2005,2,2000s,False
+Roscosmos,"Baikonur Cosmodrome, Kazakhstan",2005-03-18,21:55,Soyuz-2.1b,Angara Test 1,Active,142.0,Success,USSR/Russia,2005,3,2000s,False
+CASC,"Jiuquan Satellite Launch Center, China",2005-04-09,12:35,Long March 5,Chang'e 13,Active,25.3,Success,China,2005,4,2000s,False
+Arianespace,"Guiana Space Centre, Kourou, France",2005-05-20,22:00,Soyuz-ST,Helios 5,Active,73.6,Success,Europe,2005,5,2000s,False
+NASA,"Kennedy Space Center, Florida, USA",2005-06-23,11:40,Saturn IB,Pioneer Mission 19,Active,28.5,Success,USA,2005,6,2000s,False
+CASC,"Jiuquan Satellite Launch Center, China",2005-07-23,00:05,Long March 7,Gaofen 508,Active,42.5,Success,China,2005,7,2000s,False
+CASC,"Xichang Satellite Launch Center, China",2005-07-25,22:45,Long March 3B,Yaogan 517,Active,61.0,Success,China,2005,7,2000s,False
+JAXA,"Uchinoura Space Center, Japan",2005-08-11,20:15,Lambda 4S,Epsilon Flight 4,Active,106.8,Success,Japan,2005,8,2000s,False
+NASA,"Cape Canaveral, Florida, USA",2005-08-12,10:50,Delta IV Heavy,Atlas Mission 3,Active,148.9,Success,USA,2005,8,2000s,False
+Arianespace,"Guiana Space Centre, Kourou, France",2005-11-21,09:05,Ariane 2,Helios 7,Active,,Success,Europe,2005,11,2000s,False
+Arianespace,"Guiana Space Centre, Kourou, France",2005-12-10,18:25,Ariane 5,Eutelsat 3,Active,,Success,Europe,2005,12,2000s,False
+CASC,"Xichang Satellite Launch Center, China",2005-12-16,08:40,Long March 7,Tianzhou 26,Active,96.8,Success,China,2005,12,2000s,False
+CASC,"Xichang Satellite Launch Center, China",2006-01-11,19:55,Long March 2D,Chang'e 19,Active,46.9,Success,China,2006,1,2000s,False
+SpaceX,"Cape Canaveral, Florida, USA",2006-01-25,17:35,Falcon 9,Iridium NEXT 4,Active,119.5,Success,USA,2006,1,2000s,False
+CASC,"Taiyuan Satellite Launch Center, China",2006-03-01,01:50,Long March 7,Shenzhou 5,Active,104.6,Success,China,2006,3,2000s,False
+Roscosmos,"Plesetsk Cosmodrome, Russia",2006-06-01,08:30,Angara A5,Fregat 5,Active,285.3,Success,USSR/Russia,2006,6,2000s,False
+Arianespace,"Guiana Space Centre, Kourou, France",2006-07-04,02:55,Vega,Helios 6,Active,96.3,Success,Europe,2006,7,2000s,False
+Roscosmos,"Plesetsk Cosmodrome, Russia",2006-08-23,19:45,Soyuz-ST-A,Fregat 7,Active,201.9,Success,USSR/Russia,2006,8,2000s,False
+SpaceX,"Kennedy Space Center, Florida, USA",2006-10-04,07:15,Falcon 9,Transporter 14,Active,158.4,Failure,USA,2006,10,2000s,False
+ISRO,"Satish Dhawan Space Centre, Sriharikota, India",2006-10-08,14:20,GSLV Mk II,Cartosat 2,Active,,Success,India,2006,10,2000s,False
+CASC,"Taiyuan Satellite Launch Center, China",2006-12-04,16:10,Long March 2C,Long March 2C Demo 6,Active,13.2,Success,China,2006,12,2000s,False
+Roscosmos,"Baikonur Cosmodrome, Kazakhstan",2007-02-09,12:40,Soyuz-ST-A,Soyuz MS-07,Active,41.6,Success,USSR/Russia,2007,2,2000s,False
+Roscosmos,"Baikonur Cosmodrome, Kazakhstan",2007-02-27,20:45,Angara A5,Fregat 4,Active,47.5,Success,USSR/Russia,2007,2,2000s,False
+SpaceX,"Cape Canaveral, Florida, USA",2007-02-28,20:15,Falcon 9,Transporter 15,Active,41.8,Success,USA,2007,2,2000s,False
+ISRO,"Satish Dhawan Space Centre, Sriharikota, India",2007-04-22,05:55,PSLV-XL,GSLV-F06,Retired,232.5,Success,India,2007,4,2000s,False
+CASC,"Taiyuan Satellite Launch Center, China",2007-05-08,16:00,Long March 6,Tianzhou 8,Active,,Success,China,2007,5,2000s,False
+Arianespace,"Guiana Space Centre, Kourou, France",2007-05-26,14:45,Ariane 5,Intelsat 8,Active,82.6,Success,Europe,2007,5,2000s,False
+Arianespace,"Guiana Space Centre, Kourou, France",2007-06-03,12:40,Ariane 1,Galileo 14,Active,,Success,Europe,2007,6,2000s,False
+ESA,"Guiana Space Centre, Kourou, France",2007-06-21,11:15,Ariane 4,BepiColombo 1,Active,45.8,Partial Failure,Europe,2007,6,2000s,False
+Roscosmos,"Baikonur Cosmodrome, Kazakhstan",2007-07-11,01:30,Dnepr,Progress M-02,Active,75.3,Success,USSR/Russia,2007,7,2000s,False
+JAXA,"Tanegashima Space Center, Japan",2007-08-08,10:10,H-IIA,Akatsuki 4,Active,35.7,Success,Japan,2007,8,2000s,False
+Roscosmos,"Baikonur Cosmodrome, Kazakhstan",2007-08-26,14:45,Soyuz-ST-A,Kosmos 2,Active,33.5,Success,USSR/Russia,2007,8,2000s,False
+CASC,"Xichang Satellite Launch Center, China",2007-09-08,18:00,Long March 11,Gaofen 716,Active,290.1,Success,China,2007,9,2000s,False
+NASA,"Kennedy Space Center, Florida, USA",2007-09-12,13:10,Space Shuttle,Gemini 3,Active,128.5,Success,USA,2007,9,2000s,False
+ISRO,"Satish Dhawan Space Centre, Sriharikota, India",2007-09-27,01:50,GSLV Mk II,Chandrayaan 2,Active,,Success,India,2007,9,2000s,False
+CASC,"Taiyuan Satellite Launch Center, China",2007-10-02,08:25,Long March 2D,Yaogan 716,Active,,Partial Failure,China,2007,10,2000s,False
+Others,"Sea Launch Odyssey, Sea Launch",2007-11-20,21:00,Delta II,Sea Launch 6,Active,55.7,Success,International,2007,11,2000s,False
+CASC,"Xichang Satellite Launch Center, China",2007-11-26,00:35,Long March 2F,Shenzhou 2,Active,,Success,China,2007,11,2000s,False
+CASC,"Jiuquan Satellite Launch Center, China",2008-02-15,21:45,Long March 2F,Shenzhou 10,Active,88.7,Success,China,2008,2,2000s,False
+Arianespace,"Guiana Space Centre, Kourou, France",2008-03-07,16:05,Ariane 2,VA005,Active,69.9,Success,Europe,2008,3,2000s,False
+Arianespace,"Guiana Space Centre, Kourou, France",2008-06-11,12:45,Ariane 3,Intelsat 4,Active,70.0,Success,Europe,2008,6,2000s,False
+ISRO,"Satish Dhawan Space Centre, Sriharikota, India",2008-06-20,09:45,GSLV Mk I,RISAT 10,Retired,105.5,Success,India,2008,6,2000s,False
+SpaceX,"Kennedy Space Center, Florida, USA",2008-09-01,22:20,Falcon 1,SES 6,Retired,,Success,USA,2008,9,2000s,False
+CASC,"Jiuquan Satellite Launch Center, China",2008-09-06,16:50,Long March 3B,Yaogan 820,Retired,67.4,Success,China,2008,9,2000s,False
+ESA,"Guiana Space Centre, Kourou, France",2008-10-07,07:20,Vega,Sentinel 3,Active,25.9,Success,Europe,2008,10,2000s,False
+CASC,"Jiuquan Satellite Launch Center, China",2008-10-24,07:15,Long March 3A,Tianzhou 14,Active,73.5,Success,China,2008,10,2000s,False
+JAXA,"Uchinoura Space Center, Japan",2008-11-13,04:10,H-IIB,Epsilon Flight 3,Active,,Success,Japan,2008,11,2000s,False
+ESA,"Guiana Space Centre, Kourou, France",2008-12-04,10:00,Soyuz-ST,BepiColombo 8,Active,,Success,Europe,2008,12,2000s,False
+SpaceX,"Kennedy Space Center, Florida, USA",2008-12-10,04:10,Falcon 1,Transporter 3,Active,46.4,Success,USA,2008,12,2000s,False
+SpaceX,"Kennedy Space Center, Florida, USA",2009-01-11,01:35,Falcon 9,SES 1,Active,70.5,Success,USA,2009,1,2000s,False
+ISRO,"Satish Dhawan Space Centre, Sriharikota, India",2009-01-19,21:00,PSLV-G,PSLV-C01,Active,,Success,India,2009,1,2000s,False
+JAXA,"Uchinoura Space Center, Japan",2009-02-10,16:40,H-IIA,Hayabusa 6,Active,,Success,Japan,2009,2,2000s,False
+Others,"Alcantara Launch Center, Brazil",2009-02-21,20:20,Zenit-3SL,Sea Launch 3,Active,38.6,Success,Brazil,2009,2,2000s,False
+NASA,"Kennedy Space Center, Florida, USA",2009-04-11,04:15,Atlas-Agena,Explorer Mission 41,Active,84.9,Success,USA,2009,4,2000s,False
+JAXA,"Uchinoura Space Center, Japan",2009-04-26,22:05,H-IIB,IGS 2,Active,42.6,Success,Japan,2009,4,2000s,False
+Arianespace,"Guiana Space Centre, Kourou, France",2009-05-22,07:15,Vega,Intelsat 14,Active,223.2,Success,Europe,2009,5,2000s,False
+NASA,"Kennedy Space Center, Florida, USA",2009-07-05,22:00,Saturn IB,Gemini 16,Active,107.9,Success,USA,2009,7,2000s,False
+ISRO,"Satish Dhawan Space Centre, Sriharikota, India",2009-08-11,12:30,ASLV,RISAT 8,Active,54.1,Success,India,2009,8,2000s,False
+Arianespace,"Guiana Space Centre, Kourou, France",2009-08-18,21:55,Ariane 2,ATV 5,Active,17.6,Success,Europe,2009,8,2000s,False
+NASA,"Kennedy Space Center, Florida, USA",2009-10-14,15:05,Saturn IB,Explorer Mission 26,Active,37.9,Success,USA,2009,10,2000s,False
+JAXA,"Uchinoura Space Center, Japan",2009-11-05,00:55,H-I,Epsilon Flight 1,Active,51.5,Success,Japan,2009,11,2000s,False
+JAXA,"Tanegashima Space Center, Japan",2009-11-08,08:15,H-IIA,IGS 3,Active,44.3,Success,Japan,2009,11,2000s,False
+Arianespace,"Guiana Space Centre, Kourou, France",2009-11-22,03:35,Soyuz-ST,Helios 10,Retired,59.4,Success,Europe,2009,11,2000s,False
+Roscosmos,"Plesetsk Cosmodrome, Russia",2010-01-04,23:15,Soyuz-ST-A,GLONASS 11,Active,,Success,USSR/Russia,2010,1,2010s,False
+CASC,"Jiuquan Satellite Launch Center, China",2010-01-07,23:20,Long March 5,Tianzhou 6,Active,40.4,Success,China,2010,1,2010s,False
+CASC,"Xichang Satellite Launch Center, China",2010-01-12,03:30,Long March 2C,Tianzhou 4,Active,36.7,Success,China,2010,1,2010s,False
+Roscosmos,"Baikonur Cosmodrome, Kazakhstan",2010-01-14,19:40,Soyuz-ST-A,Kosmos 5,Retired,85.7,Success,USSR/Russia,2010,1,2010s,False
+NASA,"Vandenberg, California, USA",2010-02-24,12:00,Delta IV Heavy,Explorer Mission 6,Active,198.3,Success,USA,2010,2,2010s,False
+NASA,"Kennedy Space Center, Florida, USA",2010-03-18,17:05,Atlas V,Voyager Mission 10,Active,136.3,Success,USA,2010,3,2010s,False
+Arianespace,"Guiana Space Centre, Kourou, France",2010-04-10,01:05,Vega,VA009,Active,124.4,Success,Europe,2010,4,2010s,False
+NASA,"Wallops Flight Facility, Virginia, USA",2010-04-14,12:30,Atlas LV-3B,Explorer Mission 22,Active,,Success,USA,2010,4,2010s,False
+Roscosmos,"Baikonur Cosmodrome, Kazakhstan",2010-04-18,23:00,Proton-M,Fregat 6,Active,,Success,USSR/Russia,2010,4,2010s,False
+SpaceX,"Cape Canaveral, Florida, USA",2010-06-18,20:30,Falcon 9,Crew Dragon Demo 1,Active,144.2,Success,USA,2010,6,2010s,False
+Arianespace,"Guiana Space Centre, Kourou, France",2010-08-04,05:05,Ariane 2,Galileo 3,Active,26.7,Success,Europe,2010,8,2010s,False
+Roscosmos,"Plesetsk Cosmodrome, Russia",2010-08-11,09:00,Proton-M,GLONASS 6,Active,,Success,USSR/Russia,2010,8,2010s,False
+NASA,"Wallops Flight Facility, Virginia, USA",2010-08-11,13:15,Saturn I,Apollo 18,Active,53.4,Success,USA,2010,8,2010s,False
+SpaceX,"Cape Canaveral, Florida, USA",2010-08-16,11:40,Falcon 9,CRS 4,Active,59.8,Success,USA,2010,8,2010s,False
+JAXA,"Uchinoura Space Center, Japan",2010-08-27,19:20,H-IIB,H-IIA Flight 4,Retired,169.3,Success,Japan,2010,8,2010s,False
+JAXA,"Tanegashima Space Center, Japan",2010-09-26,17:15,Mu-3SII,IGS 5,Active,144.1,Success,Japan,2010,9,2010s,False
+JAXA,"Tanegashima Space Center, Japan",2010-11-19,08:15,H-IIB,H-IIA Flight 5,Active,,Success,Japan,2010,11,2010s,False
+SpaceX,"Cape Canaveral, Florida, USA",2010-11-22,15:35,Falcon 9,Transporter 6,Retired,59.8,Success,USA,2010,11,2010s,False
+JAXA,"Uchinoura Space Center, Japan",2010-12-08,08:10,H-I,H-IIA Flight 7,Active,68.5,Success,Japan,2010,12,2010s,False
+Arianespace,"Guiana Space Centre, Kourou, France",2011-01-25,21:05,Ariane 5,ATV 2,Active,85.8,Success,Europe,2011,1,2010s,False
+SpaceX,"Kennedy Space Center, Florida, USA",2011-02-14,14:25,Falcon 9,CRS 12,Active,113.8,Prelaunch Failure,USA,2011,2,2010s,False
+SpaceX,"Kennedy Space Center, Florida, USA",2011-02-28,16:10,Falcon 9,SES 2,Active,80.6,Success,USA,2011,2,2010s,False
+CASC,"Jiuquan Satellite Launch Center, China",2011-03-13,03:55,Long March 4B,Tianzhou 3,Active,166.4,Partial Failure,China,2011,3,2010s,False
+Others,"Sea Launch Odyssey, Sea Launch",2011-03-14,17:00,Pegasus XL,Sea Launch 7,Active,,Success,International,2011,3,2010s,False
+NASA,"Vandenberg, California, USA",2011-03-21,21:25,Atlas-Agena,Gemini 14,Active,101.6,Success,USA,2011,3,2010s,False
+SpaceX,"Cape Canaveral, Florida, USA",2011-04-27,08:35,Falcon 9,Starlink Group 2-6,Active,146.9,Success,USA,2011,4,2010s,False
+ISRO,"Satish Dhawan Space Centre, Sriharikota, India",2011-06-21,08:50,PSLV-CA,GSLV-F05,Active,,Success,India,2011,6,2010s,False
+NASA,"Vandenberg, California, USA",2011-08-15,15:10,Minotaur I,Voyager Mission 1,Active,,Success,USA,2011,8,2010s,False
+SpaceX,"Kennedy Space Center, Florida, USA",2011-08-16,10:15,Falcon 9,CRS 5,Active,88.0,Success,USA,2011,8,2010s,False
+CASC,"Jiuquan Satellite Launch Center, China",2011-09-04,09:05,Long March 1,Gaofen 1115,Active,98.4,Failure,China,2011,9,2010s,False
+SpaceX,"Kennedy Space Center, Florida, USA",2011-09-06,21:00,Falcon 9,Starlink Group 2-7,Active,28.4,Success,USA,2011,9,2010s,False
+SpaceX,"Cape Canaveral, Florida, USA",2011-09-21,11:20,Falcon 9,Starlink Group 1-1,Retired,,Success,USA,2011,9,2010s,False
+NASA,"Vandenberg, California, USA",2011-10-26,07:10,Redstone,Pioneer Mission 5,Active,101.1,Success,USA,2011,10,2010s,False
+NASA,"Kennedy Space Center, Florida, USA",2011-12-19,17:15,Atlas V,Voyager Mission 9,Active,96.7,Success,USA,2011,12,2010s,False
+SpaceX,"Kennedy Space Center, Florida, USA",2012-01-14,13:00,Falcon 9,CRS 11,Active,160.7,Success,USA,2012,1,2010s,False
+Others,"Alcantara Launch Center, Brazil",2012-01-28,19:50,Pegasus XL,Sea Launch 5,Active,78.7,Success,Brazil,2012,1,2010s,False
+ESA,"Guiana Space Centre, Kourou, France",2012-03-21,06:05,Ariane 4,BepiColombo 4,Active,23.0,Success,Europe,2012,3,2010s,False
+CASC,"Taiyuan Satellite Launch Center, China",2012-06-08,07:00,Long March 3B,Long March 3B Demo 7,Active,44.6,Success,China,2012,6,2010s,False
+SpaceX,"Kennedy Space Center, Florida, USA",2012-08-02,18:05,Falcon 9,Starlink Group 1-3,Active,182.7,Prelaunch Failure,USA,2012,8,2010s,False
+ESA,"Guiana Space Centre, Kourou, France",2012-11-19,06:35,Ariane 4,Cluster 4,Active,62.6,Success,Europe,2012,11,2010s,False
+ESA,"Guiana Space Centre, Kourou, France",2012-11-21,17:55,Soyuz-ST,Rosetta 2,Retired,214.1,Success,Europe,2012,11,2010s,False
+CASC,"Jiuquan Satellite Launch Center, China",2012-11-27,16:25,Long March 3B,Yaogan 1208,Active,88.3,Success,China,2012,11,2010s,False
+ISRO,"Satish Dhawan Space Centre, Sriharikota, India",2013-01-12,09:45,SLV-3,RISAT 13,Active,,Success,India,2013,1,2010s,False
+CASC,"Jiuquan Satellite Launch Center, China",2013-01-22,08:00,Long March 11,Chang'e 17,Active,92.8,Success,China,2013,1,2010s,False
+SpaceX,"Cape Canaveral, Florida, USA",2013-02-06,22:50,Falcon 9,Iridium NEXT 3,Active,57.9,Success,USA,2013,2,2010s,False
+SpaceX,"Vandenberg, California, USA",2013-02-07,09:20,Falcon 9,Iridium NEXT 2,Active,,Success,USA,2013,2,2010s,False
+CASC,"Jiuquan Satellite Launch Center, China",2013-02-17,02:45,Long March 3B,Chang'e 12,Active,39.3,Success,China,2013,2,2010s,False
+SpaceX,"Cape Canaveral, Florida, USA",2013-02-18,13:35,Falcon 9,Transporter 13,Active,31.4,Failure,USA,2013,2,2010s,False
+CASC,"Jiuquan Satellite Launch Center, China",2013-02-26,04:40,Long March 6,Shenzhou 3,Active,40.9,Success,China,2013,2,2010s,False
+CASC,"Taiyuan Satellite Launch Center, China",2013-03-10,21:00,Long March 5,Tianzhou 27,Active,69.5,Success,China,2013,3,2010s,False
+Arianespace,"Guiana Space Centre, Kourou, France",2013-04-28,15:55,Ariane 2,Helios 3,Active,241.9,Success,Europe,2013,4,2010s,False
+ISRO,"Satish Dhawan Space Centre, Sriharikota, India",2013-06-04,08:35,PSLV-G,Cartosat 1,Active,,Success,India,2013,6,2010s,False
+NASA,"Wallops Flight Facility, Virginia, USA",2013-06-09,02:55,Delta IV Heavy,Atlas Mission 7,Active,45.2,Success,USA,2013,6,2010s,False
+Arianespace,"Guiana Space Centre, Kourou, France",2013-08-03,15:00,Ariane 4,Eutelsat 8,Active,72.7,Success,Europe,2013,8,2010s,False
+JAXA,"Tanegashima Space Center, Japan",2013-08-08,05:25,H-I,Hayabusa 8,Active,37.8,Success,Japan,2013,8,2010s,False
+ESA,"Guiana Space Centre, Kourou, France",2013-08-12,12:30,Ariane 5,Cluster 1,Active,101.4,Success,Europe,2013,8,2010s,False
+SpaceX,"Cape Canaveral, Florida, USA",2013-08-16,11:05,Falcon 9,SES 8,Retired,10.0,Success,USA,2013,8,2010s,False
+ISRO,"Satish Dhawan Space Centre, Sriharikota, India",2013-08-28,22:00,GSLV Mk I,GSLV-F01,Active,,Success,India,2013,8,2010s,False
+CASC,"Xichang Satellite Launch Center, China",2013-09-17,11:45,Long March 2C,Yaogan 1309,Active,91.5,Success,China,2013,9,2010s,False
+CASC,"Taiyuan Satellite Launch Center, China",2013-10-04,08:25,Long March 7,Tianzhou 7,Active,49.3,Success,China,2013,10,2010s,False
+Others,"Alcantara Launch Center, Brazil",2013-10-05,08:40,Pegasus XL,VLS 1,Active,385.6,Success,Brazil,2013,10,2010s,False
+Arianespace,"Guiana Space Centre, Kourou, France",2013-11-07,20:05,Ariane 4,Helios 4,Active,128.5,Success,Europe,2013,11,2010s,False
+CASC,"Xichang Satellite Launch Center, China",2013-11-17,12:15,Long March 11,Chang'e 7,Active,72.3,Success,China,2013,11,2010s,False
+JAXA,"Tanegashima Space Center, Japan",2013-11-24,03:10,Mu-3SII,IGS 4,Active,75.8,Success,Japan,2013,11,2010s,False
+Roscosmos,"Plesetsk Cosmodrome, Russia",2013-12-03,21:55,Angara A5,GLONASS 14,Active,114.3,Success,USSR/Russia,2013,12,2010s,False
+CASC,"Taiyuan Satellite Launch Center, China",2014-02-04,14:45,Long March 2F,Yaogan 1411,Active,110.8,Success,China,2014,2,2010s,False
+NASA,"Wallops Flight Facility, Virginia, USA",2014-03-05,11:15,Atlas LV-3B,Explorer Mission 37,Active,265.2,Success,USA,2014,3,2010s,False
+CASC,"Xichang Satellite Launch Center, China",2014-03-26,17:00,Long March 7,Yaogan 1412,Active,35.7,Success,China,2014,3,2010s,False
+Roscosmos,"Plesetsk Cosmodrome, Russia",2014-04-02,00:40,Soyuz-ST-A,Fregat 1,Active,69.6,Success,USSR/Russia,2014,4,2010s,False
+Arianespace,"Guiana Space Centre, Kourou, France",2014-04-02,18:30,Ariane 1,Galileo 2,Active,21.5,Success,Europe,2014,4,2010s,False
+Others,"Launch Complex 1, Mahia, New Zealand",2014-05-24,10:10,Delta II,Sea Launch 1,Active,95.5,Success,USA,2014,5,2010s,False
+NASA,"Vandenberg, California, USA",2014-06-24,04:30,Delta II,Atlas Mission 12,Active,,Success,USA,2014,6,2010s,False
+CASC,"Taiyuan Satellite Launch Center, China",2014-07-10,18:40,Long March 2C,Gaofen 1409,Active,,Success,China,2014,7,2010s,False
+CASC,"Xichang Satellite Launch Center, China",2014-08-09,20:25,Long March 4B,Yaogan 1413,Active,93.8,Success,China,2014,8,2010s,False
+NASA,"Cape Canaveral, Florida, USA",2014-08-16,13:40,Saturn V,Atlas Mission 11,Retired,63.7,Success,USA,2014,8,2010s,False
+Arianespace,"Guiana Space Centre, Kourou, France",2014-08-24,02:40,Ariane 1,Intelsat 2,Retired,56.7,Success,Europe,2014,8,2010s,False
+SpaceX,"Kennedy Space Center, Florida, USA",2014-09-09,12:40,Falcon 9,CRS 10,Active,188.0,Success,USA,2014,9,2010s,False
+CASC,"Taiyuan Satellite Launch Center, China",2014-09-14,10:45,Long March 11,Tianzhou 23,Active,,Success,China,2014,9,2010s,False
+NASA,"Vandenberg, California, USA",2014-09-18,07:00,Atlas LV-3B,Mercury 6,Retired,63.6,Success,USA,2014,9,2010s,False
+CASC,"Xichang Satellite Launch Center, China",2014-10-02,21:00,Long March 3B,Yaogan 1415,Retired,235.6,Success,China,2014,10,2010s,False
+SpaceX,"Vandenberg, California, USA",2014-11-05,14:50,Falcon 9,Crew Dragon Crew 7,Active,100.2,Success,USA,2014,11,2010s,False
+NASA,"Cape Canaveral, Florida, USA",2014-11-12,05:00,Redstone,Gemini 11,Active,151.8,Success,USA,2014,11,2010s,False
+SpaceX,"Vandenberg, California, USA",2014-12-14,18:00,Falcon 9,Starlink Group 1-2,Retired,42.1,Success,USA,2014,12,2010s,False
+JAXA,"Uchinoura Space Center, Japan",2014-12-17,05:10,H-IIA,Hayabusa 12,Active,,Success,Japan,2014,12,2010s,False
+NASA,"Kennedy Space Center, Florida, USA",2015-01-12,12:40,Titan II GLV,Atlas Mission 18,Retired,,Success,USA,2015,1,2010s,False
+SpaceX,"Vandenberg, California, USA",2015-02-02,02:25,Falcon 9,Iridium NEXT 5,Active,50.3,Success,USA,2015,2,2010s,False
+SpaceX,"Kennedy Space Center, Florida, USA",2015-02-23,18:00,Falcon 9,Crew Dragon Crew 5,Active,24.5,Success,USA,2015,2,2010s,False
+JAXA,"Uchinoura Space Center, Japan",2015-04-04,02:15,Mu-3SII,H-IIA Flight 8,Active,73.7,Success,Japan,2015,4,2010s,False
+SpaceX,"Vandenberg, California, USA",2015-04-06,21:05,Falcon 9,Crew Dragon Crew 6,Active,115.8,Success,USA,2015,4,2010s,False
+Arianespace,"Guiana Space Centre, Kourou, France",2015-04-28,12:00,Ariane 4,Galileo 7,Active,31.3,Success,Europe,2015,4,2010s,False
+Roscosmos,"Baikonur Cosmodrome, Kazakhstan",2015-05-13,17:20,Soyuz-2.1b,GLONASS 4,Active,161.3,Success,USSR/Russia,2015,5,2010s,False
+ISRO,"Satish Dhawan Space Centre, Sriharikota, India",2015-05-18,16:10,GSLV Mk I,PSLV-C04,Active,28.1,Success,India,2015,5,2010s,False
+JAXA,"Uchinoura Space Center, Japan",2015-06-10,06:40,H-II,IGS 6,Active,171.8,Success,Japan,2015,6,2010s,False
+Others,"Alcantara Launch Center, Brazil",2015-07-09,03:20,Delta II,Commercial Demo 1,Active,123.2,Success,Brazil,2015,7,2010s,False
+ISRO,"Satish Dhawan Space Centre, Sriharikota, India",2015-08-15,16:55,GSLV Mk I,Chandrayaan 3,Retired,,Success,India,2015,8,2010s,False
+Arianespace,"Guiana Space Centre, Kourou, France",2015-08-26,09:20,Ariane 5,VA006,Active,49.7,Success,Europe,2015,8,2010s,False
+SpaceX,"Vandenberg, California, USA",2015-09-03,23:35,Falcon 9,SES 3,Active,60.3,Partial Failure,USA,2015,9,2010s,False
+ISRO,"Satish Dhawan Space Centre, Sriharikota, India",2015-09-07,21:10,ASLV,Cartosat 7,Active,43.1,Success,India,2015,9,2010s,False
+NASA,"Vandenberg, California, USA",2015-09-08,06:20,Saturn I,Voyager Mission 12,Active,66.2,Success,USA,2015,9,2010s,False
+Others,"Sea Launch Odyssey, Sea Launch",2015-10-10,14:10,Pegasus XL,Electron Flight 1,Active,106.6,Success,International,2015,10,2010s,False
+ESA,"Guiana Space Centre, Kourou, France",2015-11-04,14:15,Soyuz-ST,Cluster 3,Active,,Success,Europe,2015,11,2010s,False
+SpaceX,"Vandenberg, California, USA",2015-11-09,14:00,Falcon 9,Crew Dragon Crew 4,Active,72.8,Success,USA,2015,11,2010s,False
+Arianespace,"Guiana Space Centre, Kourou, France",2015-11-17,20:50,Soyuz-ST,Eutelsat 9,Active,114.4,Success,Europe,2015,11,2010s,False
+ISRO,"Satish Dhawan Space Centre, Sriharikota, India",2015-12-03,18:05,GSLV Mk II,RISAT 4,Retired,128.6,Success,India,2015,12,2010s,False
+Others,"Alcantara Launch Center, Brazil",2015-12-11,19:25,Electron,VLS 5,Active,217.4,Success,Brazil,2015,12,2010s,False
+CASC,"Taiyuan Satellite Launch Center, China",2015-12-13,02:35,Long March 2C,Tianzhou 21,Active,40.6,Success,China,2015,12,2010s,False
+CASC,"Jiuquan Satellite Launch Center, China",2016-01-13,05:10,Long March 2D,Chang'e 5,Active,195.9,Success,China,2016,1,2010s,False
+SpaceX,"Cape Canaveral, Florida, USA",2016-01-27,04:45,Falcon 9,Transporter 12,Active,228.8,Success,USA,2016,1,2010s,False
+SpaceX,"Vandenberg, California, USA",2016-02-12,21:25,Falcon 9,SES 4,Active,68.0,Success,USA,2016,2,2010s,False
+SpaceX,"Vandenberg, California, USA",2016-03-03,20:50,Falcon 9,Transporter 9,Active,73.0,Success,USA,2016,3,2010s,False
+JAXA,"Tanegashima Space Center, Japan",2016-03-06,22:40,Mu-3SII,Akatsuki 2,Active,38.5,Failure,Japan,2016,3,2010s,False
+Arianespace,"Guiana Space Centre, Kourou, France",2016-03-09,15:35,Vega,Galileo 13,Active,60.9,Success,Europe,2016,3,2010s,False
+ESA,"Guiana Space Centre, Kourou, France",2016-03-09,23:50,Soyuz-ST,BepiColombo 7,Active,140.1,Success,Europe,2016,3,2010s,False
+SpaceX,"Kennedy Space Center, Florida, USA",2016-03-15,21:30,Falcon 9,Starlink Group 2-9,Active,231.8,Success,USA,2016,3,2010s,False
+NASA,"Vandenberg, California, USA",2016-05-14,00:00,Saturn I,Gemini 13,Active,56.9,Success,USA,2016,5,2010s,False
+Others,"Sea Launch Odyssey, Sea Launch",2016-06-27,00:45,Electron,Electron Flight 3,Active,69.9,Success,International,2016,6,2010s,False
+SpaceX,"Vandenberg, California, USA",2016-07-11,20:05,Falcon 9,Crew Dragon Crew 9,Retired,24.9,Success,USA,2016,7,2010s,False
+CASC,"Wenchang Spacecraft Launch Site, China",2016-07-11,21:25,Long March 1,Yaogan 1602,Active,382.0,Success,China,2016,7,2010s,False
+SpaceX,"Kennedy Space Center, Florida, USA",2016-07-17,23:45,Falcon 9,Starlink Group 1-4,Active,18.6,Success,USA,2016,7,2010s,False
+NASA,"Kennedy Space Center, Florida, USA",2016-07-27,20:40,Saturn IB,Pioneer Mission 3,Active,,Success,USA,2016,7,2010s,False
+Roscosmos,"Plesetsk Cosmodrome, Russia",2016-08-11,19:15,Proton-M,GLONASS 8,Active,119.2,Success,USSR/Russia,2016,8,2010s,False
+SpaceX,"Cape Canaveral, Florida, USA",2016-08-12,06:50,Falcon 9,Crew Dragon Crew 3,Active,86.9,Success,USA,2016,8,2010s,False
+ESA,"Guiana Space Centre, Kourou, France",2016-09-13,19:05,Soyuz-ST,ExoMars 3,Active,50.0,Success,Europe,2016,9,2010s,False
+NASA,"Vandenberg, California, USA",2016-10-14,06:50,Atlas V,Mercury 1,Retired,54.0,Success,USA,2016,10,2010s,False
+NASA,"Kennedy Space Center, Florida, USA",2016-10-14,06:50,Saturn I,Atlas Mission 9,Active,,Success,USA,2016,10,2010s,False
+CASC,"Taiyuan Satellite Launch Center, China",2016-11-09,23:00,Long March 4B,Long March 4B Demo 9,Active,,Success,China,2016,11,2010s,False
+CASC,"Jiuquan Satellite Launch Center, China",2016-11-10,04:15,Long March 3B,Tianzhou 20,Active,61.0,Success,China,2016,11,2010s,False
+JAXA,"Uchinoura Space Center, Japan",2016-12-26,08:25,Lambda 4S,Hayabusa 3,Active,28.5,Success,Japan,2016,12,2010s,False
+SpaceX,"Kennedy Space Center, Florida, USA",2017-01-04,13:15,Falcon 9,Iridium NEXT 10,Retired,,Partial Failure,USA,2017,1,2010s,False
+JAXA,"Uchinoura Space Center, Japan",2017-01-10,12:50,Mu-3SII,Epsilon Flight 6,Active,41.0,Success,Japan,2017,1,2010s,False
+Arianespace,"Guiana Space Centre, Kourou, France",2017-03-05,17:00,Ariane 1,Intelsat 10,Active,89.1,Success,Europe,2017,3,2010s,False
+NASA,"Cape Canaveral, Florida, USA",2017-03-09,15:40,Atlas-Agena,Voyager Mission 15,Active,162.6,Success,USA,2017,3,2010s,False
+SpaceX,"Vandenberg, California, USA",2017-03-28,05:40,Falcon 9,Transporter 16,Active,36.7,Success,USA,2017,3,2010s,False
+Arianespace,"Guiana Space Centre, Kourou, France",2017-04-08,10:00,Ariane 1,Eutelsat 2,Active,31.1,Success,Europe,2017,4,2010s,False
+SpaceX,"Kennedy Space Center, Florida, USA",2017-04-10,12:50,Falcon 9,Transporter 11,Active,,Success,USA,2017,4,2010s,False
+Roscosmos,"Baikonur Cosmodrome, Kazakhstan",2017-04-12,23:00,Dnepr,Progress M-01,Retired,61.1,Success,USSR/Russia,2017,4,2010s,False
+SpaceX,"Cape Canaveral, Florida, USA",2017-04-17,21:30,Falcon 9,CRS 6,Retired,126.6,Success,USA,2017,4,2010s,False
+SpaceX,"Kennedy Space Center, Florida, USA",2017-05-02,13:15,Falcon 9,Starlink Group 1-5,Active,140.8,Success,USA,2017,5,2010s,False
+Others,"Alcantara Launch Center, Brazil",2017-05-18,14:00,Pegasus XL,VLS 6,Retired,149.0,Success,Brazil,2017,5,2010s,False
+CASC,"Wenchang Spacecraft Launch Site, China",2017-06-08,22:40,Long March 3B,Gaofen 1707,Active,110.1,Partial Failure,China,2017,6,2010s,False
+CASC,"Xichang Satellite Launch Center, China",2017-07-21,19:30,Long March 3B,Chang'e 11,Active,53.2,Success,China,2017,7,2010s,False
+Roscosmos,"Plesetsk Cosmodrome, Russia",2017-08-02,14:35,Soyuz-2.1b,Soyuz MS-01,Active,32.3,Success,USSR/Russia,2017,8,2010s,False
+Arianespace,"Guiana Space Centre, Kourou, France",2017-08-02,18:15,Ariane 3,Eutelsat 10,Active,47.3,Success,Europe,2017,8,2010s,False
+CASC,"Wenchang Spacecraft Launch Site, China",2017-08-08,04:05,Long March 2F,Gaofen 1710,Active,110.4,Success,China,2017,8,2010s,False
+ESA,"Guiana Space Centre, Kourou, France",2017-08-11,16:50,Ariane 5,BepiColombo 6,Active,79.2,Success,Europe,2017,8,2010s,False
+NASA,"Cape Canaveral, Florida, USA",2017-08-25,02:45,Minotaur I,Gemini 7,Retired,40.6,Success,USA,2017,8,2010s,False
+SpaceX,"Vandenberg, California, USA",2017-09-02,04:20,Falcon 9,CRS 8,Active,84.5,Success,USA,2017,9,2010s,False
+SpaceX,"Vandenberg, California, USA",2017-09-22,13:35,Falcon 9,Transporter 7,Active,48.8,Success,USA,2017,9,2010s,False
+NASA,"Kennedy Space Center, Florida, USA",2017-09-25,17:35,Saturn V,Voyager Mission 25,Active,122.5,Success,USA,2017,9,2010s,False
+NASA,"Wallops Flight Facility, Virginia, USA",2017-12-28,17:00,Minotaur I,Explorer Mission 9,Active,20.1,Success,USA,2017,12,2010s,False
+ISRO,"Satish Dhawan Space Centre, Sriharikota, India",2018-02-05,00:30,GSLV Mk I,Mars Orbiter 4,Active,67.3,Success,India,2018,2,2010s,False
+SpaceX,"Kennedy Space Center, Florida, USA",2018-02-25,02:05,Falcon 1,CRS 7,Active,96.1,Success,USA,2018,2,2010s,False
+SpaceX,"Cape Canaveral, Florida, USA",2018-03-15,03:45,Falcon 9,CRS 1,Active,93.9,Success,USA,2018,3,2010s,False
+CASC,"Xichang Satellite Launch Center, China",2018-03-19,15:20,Long March 11,Gaofen 1812,Active,28.8,Success,China,2018,3,2010s,False
+SpaceX,"Cape Canaveral, Florida, USA",2018-04-22,07:35,Falcon 1,CRS 9,Active,51.3,Success,USA,2018,4,2010s,False
+Others,"Sea Launch Odyssey, Sea Launch",2018-05-23,07:30,Delta II,Commercial Demo 3,Active,25.3,Success,International,2018,5,2010s,False
+SpaceX,"Kennedy Space Center, Florida, USA",2018-06-27,21:20,Falcon 1,Transporter 4,Active,15.3,Success,USA,2018,6,2010s,False
+SpaceX,"Vandenberg, California, USA",2018-07-26,22:35,Falcon 1,Transporter 1,Active,89.1,Success,USA,2018,7,2010s,False
+SpaceX,"Cape Canaveral, Florida, USA",2018-08-04,04:35,Falcon 1,Transporter 10,Active,,Success,USA,2018,8,2010s,False
+SpaceX,"Cape Canaveral, Florida, USA",2018-08-04,18:40,Falcon 1,CRS 2,Active,82.8,Success,USA,2018,8,2010s,False
+CASC,"Taiyuan Satellite Launch Center, China",2018-08-15,05:30,Long March 6,Gaofen 1801,Active,14.1,Success,China,2018,8,2010s,False
+Arianespace,"Guiana Space Centre, Kourou, France",2018-09-15,16:35,Ariane 4,ATV 1,Active,68.2,Failure,Europe,2018,9,2010s,False
+SpaceX,"Vandenberg, California, USA",2018-09-21,04:30,Falcon 9,Starlink Group 2-8,Active,111.5,Success,USA,2018,9,2010s,False
+SpaceX,"Cape Canaveral, Florida, USA",2018-10-10,01:40,Falcon 1,SES 5,Active,81.1,Success,USA,2018,10,2010s,False
+SpaceX,"Cape Canaveral, Florida, USA",2018-10-15,15:40,Falcon Heavy,Transporter 8,Active,130.5,Success,USA,2018,10,2010s,False
+SpaceX,"Vandenberg, California, USA",2018-10-23,20:10,Falcon 1,SES 7,Active,107.0,Success,USA,2018,10,2010s,False
+ISRO,"Satish Dhawan Space Centre, Sriharikota, India",2018-10-28,19:05,GSLV Mk I,Mars Orbiter 6,Active,62.0,Success,India,2018,10,2010s,False
+SpaceX,"Kennedy Space Center, Florida, USA",2018-11-21,12:30,Falcon 1,Iridium NEXT 9,Active,336.1,Success,USA,2018,11,2010s,False
+SpaceX,"Vandenberg, California, USA",2018-12-23,19:45,Falcon Heavy,Iridium NEXT 8,Active,49.1,Success,USA,2018,12,2010s,False
+Others,"Alcantara Launch Center, Brazil",2019-02-02,17:35,Electron,Sea Launch 2,Active,,Success,Brazil,2019,2,2010s,False
+CASC,"Jiuquan Satellite Launch Center, China",2019-02-15,04:55,Long March 2F,Chang'e 20,Active,77.3,Success,China,2019,2,2010s,False
+ISRO,"Satish Dhawan Space Centre, Sriharikota, India",2019-03-10,05:20,PSLV-XL,GSLV-F04,Active,243.8,Success,India,2019,3,2010s,False
+SpaceX,"Cape Canaveral, Florida, USA",2019-05-22,05:35,Falcon 9,Crew Dragon Demo 2,Active,102.6,Success,USA,2019,5,2010s,False
+SpaceX,"Vandenberg, California, USA",2019-09-10,23:15,Falcon 1,CRS 3,Active,46.5,Success,USA,2019,9,2010s,False
+ISRO,"Satish Dhawan Space Centre, Sriharikota, India",2019-09-19,20:10,ASLV,PSLV-C03,Active,222.8,Success,India,2019,9,2010s,False
+SpaceX,"Kennedy Space Center, Florida, USA",2019-09-27,09:00,Falcon 9,Crew Dragon Crew 11,Active,157.4,Success,USA,2019,9,2010s,False
+ISRO,"Satish Dhawan Space Centre, Sriharikota, India",2019-09-27,15:05,PSLV-CA,Chandrayaan 1,Retired,124.3,Success,India,2019,9,2010s,False
+CASC,"Jiuquan Satellite Launch Center, China",2019-10-23,20:45,Long March 6,Tianzhou 10,Active,500.0,Success,China,2019,10,2010s,False
+Roscosmos,"Plesetsk Cosmodrome, Russia",2019-11-23,13:25,Dnepr,GLONASS 3,Active,,Partial Failure,USSR/Russia,2019,11,2010s,False
+Roscosmos,"Plesetsk Cosmodrome, Russia",2020-02-02,11:50,Soyuz-2.1b,GLONASS 5,Active,24.2,Success,USSR/Russia,2020,2,2020s,False
+SpaceX,"Kennedy Space Center, Florida, USA",2020-02-10,22:45,Falcon Heavy,Crew Dragon Crew 8,Active,17.8,Success,USA,2020,2,2020s,False
+SpaceX,"Kennedy Space Center, Florida, USA",2020-02-17,00:25,Falcon 1,Iridium NEXT 1,Active,118.6,Success,USA,2020,2,2020s,False
+CASC,"Xichang Satellite Launch Center, China",2020-02-25,01:40,Long March 3A,Gaofen 2013,Active,64.0,Success,China,2020,2,2020s,False
+ISRO,"Satish Dhawan Space Centre, Sriharikota, India",2020-03-01,01:20,ASLV,Mars Orbiter 2,Active,78.4,Success,India,2020,3,2020s,False
+NASA,"Cape Canaveral, Florida, USA",2020-03-18,00:05,Saturn IB,Atlas Mission 19,Active,212.9,Failure,USA,2020,3,2020s,False
+Arianespace,"Guiana Space Centre, Kourou, France",2020-03-27,13:45,Ariane 4,VA004,Active,176.9,Partial Failure,Europe,2020,3,2020s,False
+NASA,"Wallops Flight Facility, Virginia, USA",2020-04-05,05:50,Saturn I,Gemini 5,Active,65.2,Success,USA,2020,4,2020s,False
+SpaceX,"Cape Canaveral, Florida, USA",2020-04-09,14:50,Falcon 1,Starlink Group 2-10,Retired,235.0,Success,USA,2020,4,2020s,False
+JAXA,"Tanegashima Space Center, Japan",2020-04-20,12:25,H-IIB,Akatsuki 1,Active,78.7,Success,Japan,2020,4,2020s,False
+NASA,"Vandenberg, California, USA",2020-05-01,15:45,Delta II,Explorer Mission 2,Active,61.9,Partial Failure,USA,2020,5,2020s,False
+ISRO,"Satish Dhawan Space Centre, Sriharikota, India",2020-05-19,02:45,ASLV,GSLV-F07,Active,17.0,Success,India,2020,5,2020s,False
+NASA,"Cape Canaveral, Florida, USA",2020-05-23,13:30,Atlas V,Voyager Mission 6,Active,61.1,Success,USA,2020,5,2020s,False
+CASC,"Jiuquan Satellite Launch Center, China",2020-07-14,19:40,Long March 3B,Long March 3B Demo 8,Active,,Success,China,2020,7,2020s,False
+SpaceX,"Kennedy Space Center, Florida, USA",2020-07-19,01:20,Falcon Heavy,Iridium NEXT 7,Active,,Success,USA,2020,7,2020s,False
+CASC,"Taiyuan Satellite Launch Center, China",2020-08-19,07:30,Long March 7,Chang'e 14,Active,35.1,Success,China,2020,8,2020s,False
+Roscosmos,"Plesetsk Cosmodrome, Russia",2020-09-04,04:50,Soyuz-ST-A,Kosmos 1,Active,90.8,Success,USSR/Russia,2020,9,2020s,False
+ESA,"Guiana Space Centre, Kourou, France",2020-09-07,17:55,Ariane 5,Sentinel 1,Active,189.5,Success,Europe,2020,9,2020s,False
+JAXA,"Tanegashima Space Center, Japan",2020-09-25,00:35,Epsilon,Hayabusa 9,Retired,53.1,Success,Japan,2020,9,2020s,False
+ISRO,"Satish Dhawan Space Centre, Sriharikota, India",2020-10-06,16:10,GSLV Mk III,RISAT 3,Active,59.2,Success,India,2020,10,2020s,False
+SpaceX,"Cape Canaveral, Florida, USA",2020-10-23,18:40,Falcon 1,Iridium NEXT 6,Active,70.1,Success,USA,2020,10,2020s,False
+SpaceX,"Cape Canaveral, Florida, USA",2020-10-25,15:20,Falcon Heavy,Transporter 2,Active,290.9,Success,USA,2020,10,2020s,False
+CASC,"Wenchang Spacecraft Launch Site, China",2020-11-07,22:15,Long March 2C,Shenzhou 7,Active,47.6,Success,China,2020,11,2020s,False
+Others,"Alcantara Launch Center, Brazil",2020-11-17,14:30,Delta II,Sea Launch 4,Active,76.1,Success,Brazil,2020,11,2020s,False
+SpaceX,"Cape Canaveral, Florida, USA",2020-11-25,23:15,Falcon 1,Crew Dragon Crew 10,Active,80.1,Success,USA,2020,11,2020s,False
+Roscosmos,"Vostochny Cosmodrome, Russia",2020-11-26,12:55,Angara A5,Soyuz MS-06,Active,65.4,Success,USSR/Russia,2020,11,2020s,False
+CASC,"Xichang Satellite Launch Center, China",2020-11-28,17:00,Long March 3B,Long March 3B Demo 4,Active,,Success,China,2020,11,2020s,False
+CASC,"Xichang Satellite Launch Center, China",2020-12-07,21:45,Long March 1,Shenzhou 9,Active,154.0,Success,China,2020,12,2020s,False
+ISRO,"Satish Dhawan Space Centre, Sriharikota, India",2020-12-15,14:20,GSLV Mk I,Mars Orbiter 5,Active,,Success,India,2020,12,2020s,False
+SpaceX,"Cape Canaveral, Florida, USA",2020-12-20,09:10,Falcon 9,Transporter 5,Retired,,Success,USA,2020,12,2020s,False
+CASC,"Xichang Satellite Launch Center, China",2020-12-25,17:40,Long March 2C,Tianzhou 25,Active,80.1,Success,China,2020,12,2020s,False
